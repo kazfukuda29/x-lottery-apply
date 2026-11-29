@@ -1012,12 +1012,20 @@
      "created_at": "2026-11-28T21:35+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2126815903316890032",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126815903316890032",
+     "created_at": "2026-11-29T08:10+09:00",
+     "likes": 1,
+     "reposts": 0
     }
    ],
    "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-28T16:05+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i073a921cd7",
@@ -1029,7 +1037,7 @@
    "apply_start": "2026-11-26T11:00+09:00",
    "apply_end": "2026-11-29T23:59+09:00",
    "apply_url": "https://aeonretail.com/Page/k-entry_01.aspx",
-   "detail_url": null,
+   "detail_url": "https://x.com/premium_kakaku/status/2126014397596508407",
    "requirements": [
     "会員登録",
     "クレジットカード"
@@ -1067,12 +1075,20 @@
      "created_at": "2026-11-28T22:34+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2126767215039103343",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2126767215039103343",
+     "created_at": "2026-11-29T04:56+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i7bfeaff018",
@@ -1084,7 +1100,7 @@
    "apply_start": "2026-11-27T17:00+09:00",
    "apply_end": "2026-11-29T23:59+09:00",
    "apply_url": "https://www.1999.co.jp/list/3352/7/1",
-   "detail_url": null,
+   "detail_url": "https://x.com/premium_kakaku/status/2126292525568979317",
    "requirements": [
     "会員登録",
     "購入履歴",
@@ -1123,12 +1139,28 @@
      "created_at": "2026-11-28T15:43+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2126767215039103343",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2126767215039103343",
+     "created_at": "2026-11-29T04:56+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-11-28T16:05+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i8e7755d6fa",
@@ -1140,7 +1172,7 @@
    "apply_start": "2026-11-26T11:00+09:00",
    "apply_end": "2026-11-29T23:59+09:00",
    "apply_url": "https://aeonretail.com/Page/k-entry_01.aspx",
-   "detail_url": null,
+   "detail_url": "https://x.com/premium_kakaku/status/2126014397596508407",
    "requirements": [
     "会員登録",
     "クレジットカード",
@@ -1195,12 +1227,28 @@
      "created_at": "2026-11-28T22:18+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2126767215039103343",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2126767215039103343",
+     "created_at": "2026-11-29T04:56+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i0a7f2ffc76",
@@ -1212,7 +1260,7 @@
    "apply_start": "2026-11-26T11:00+09:00",
    "apply_end": "2026-11-29T23:59+09:00",
    "apply_url": "https://aeonretail.com/Page/k-entry_01.aspx",
-   "detail_url": null,
+   "detail_url": "https://x.com/premium_kakaku/status/2126014397596508407",
    "requirements": [
     "会員登録",
     "クレジットカード",
@@ -1267,12 +1315,28 @@
      "created_at": "2026-11-28T22:18+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2126767215039103343",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2126767215039103343",
+     "created_at": "2026-11-29T04:56+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i7941fc51ef",
@@ -1284,7 +1348,7 @@
    "apply_start": "2026-11-26T11:00+09:00",
    "apply_end": "2026-11-29T23:59+09:00",
    "apply_url": "https://aeonretail.com/Page/k-entry_01.aspx",
-   "detail_url": null,
+   "detail_url": "https://x.com/premium_kakaku/status/2126014397596508407",
    "requirements": [
     "会員登録",
     "クレジットカード",
@@ -1339,12 +1403,28 @@
      "created_at": "2026-11-28T22:18+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2126767215039103343",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2126767215039103343",
+     "created_at": "2026-11-29T04:56+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "iaeed71df85",
@@ -1386,12 +1466,20 @@
      "created_at": "2026-11-28T23:28+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2126767215039103343",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2126767215039103343",
+     "created_at": "2026-11-29T04:56+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 0,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i2e3890b171",
@@ -1403,7 +1491,7 @@
    "apply_start": "2026-11-27T17:00+09:00",
    "apply_end": "2026-11-29T23:59+09:00",
    "apply_url": "https://www.1999.co.jp/list/3352/7/1",
-   "detail_url": null,
+   "detail_url": "https://x.com/premium_kakaku/status/2126292525568979317",
    "requirements": [
     "会員登録",
     "購入履歴",
@@ -1442,12 +1530,28 @@
      "created_at": "2026-11-28T15:43+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2126767215039103343",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2126767215039103343",
+     "created_at": "2026-11-29T04:56+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-11-28T16:05+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i5dcc022c5b",
@@ -1459,7 +1563,7 @@
    "apply_start": "2026-11-27T17:00+09:00",
    "apply_end": "2026-11-29T23:59+09:00",
    "apply_url": "https://www.1999.co.jp/list/3352/7/1",
-   "detail_url": null,
+   "detail_url": "https://x.com/premium_kakaku/status/2126292525568979317",
    "requirements": [
     "会員登録",
     "購入履歴"
@@ -1481,12 +1585,20 @@
      "created_at": "2026-11-27T21:30+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2126767215039103343",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2126767215039103343",
+     "created_at": "2026-11-29T04:56+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 0,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-11-27T22:44+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "if4555e02a5",
@@ -1498,7 +1610,7 @@
    "apply_start": "2026-11-27T17:00+09:00",
    "apply_end": "2026-11-29T23:59+09:00",
    "apply_url": "https://www.1999.co.jp/list/3352/7/1",
-   "detail_url": null,
+   "detail_url": "https://x.com/premium_kakaku/status/2126292525568979317",
    "requirements": [
     "会員登録",
     "購入履歴"
@@ -1520,12 +1632,20 @@
      "created_at": "2026-11-27T21:30+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2126767215039103343",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2126767215039103343",
+     "created_at": "2026-11-29T04:56+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 0,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-11-27T22:44+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i2e381225bd",
@@ -1606,7 +1726,7 @@
    "apply_start": "2026-11-27T17:00+09:00",
    "apply_end": "2026-11-29T23:59+09:00",
    "apply_url": "https://www.1999.co.jp/list/3352/7/1",
-   "detail_url": null,
+   "detail_url": "https://x.com/premium_kakaku/status/2126292525568979317",
    "requirements": [
     "会員登録",
     "購入履歴"
@@ -1628,12 +1748,20 @@
      "created_at": "2026-11-27T21:30+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2126767215039103343",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2126767215039103343",
+     "created_at": "2026-11-29T04:56+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 0,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-11-27T22:44+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i602896f68e",
@@ -1645,7 +1773,7 @@
    "apply_start": "2026-11-27T17:00+09:00",
    "apply_end": "2026-11-29T23:59+09:00",
    "apply_url": "https://www.1999.co.jp/list/3352/7/1",
-   "detail_url": null,
+   "detail_url": "https://x.com/premium_kakaku/status/2126292525568979317",
    "requirements": [
     "会員登録",
     "購入履歴"
@@ -1667,12 +1795,20 @@
      "created_at": "2026-11-27T21:30+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2126767215039103343",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2126767215039103343",
+     "created_at": "2026-11-29T04:56+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 0,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-11-27T22:44+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i79e3e98254",
@@ -1684,29 +1820,13 @@
    "apply_start": null,
    "apply_end": "2026-11-29T23:59+09:00",
    "apply_url": "https://pokemon.fukufukutoreka.com/lottery/31",
-   "detail_url": null,
+   "detail_url": "https://x.com/premium_kakaku/status/2124852987176816758",
    "requirements": [
     "購入履歴",
     "会員登録"
    ],
    "announce_date": null,
    "sources": [
-    {
-     "post_id": "2125221236162904459",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2125221236162904459",
-     "created_at": "2026-11-24T22:33+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2125363846915178987",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2125363846915178987",
-     "created_at": "2026-11-25T08:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
     {
      "post_id": "2125440597880426955",
      "author": "stock_alertv2",
@@ -1754,12 +1874,28 @@
      "created_at": "2026-11-28T22:18+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2126767215039103343",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2126767215039103343",
+     "created_at": "2026-11-29T04:56+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i0c4a28edb0",
@@ -1808,14 +1944,6 @@
    ],
    "announce_date": "2026-12-04",
    "sources": [
-    {
-     "post_id": "2125209365405974909",
-     "author": "datto_TCG",
-     "url": "https://x.com/datto_TCG/status/2125209365405974909",
-     "created_at": "2026-11-24T21:46+09:00",
-     "likes": 1,
-     "reposts": 0
-    },
     {
      "post_id": "2125363846915178987",
      "author": "crashseq",
@@ -1871,12 +1999,20 @@
      "created_at": "2026-11-28T22:18+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "id9eda025f3",
@@ -1957,14 +2093,6 @@
    "announce_date": "2026-12-09",
    "sources": [
     {
-     "post_id": "2125548743185547504",
-     "author": "datto_TCG",
-     "url": "https://x.com/datto_TCG/status/2125548743185547504",
-     "created_at": "2026-11-25T20:14+09:00",
-     "likes": 2,
-     "reposts": 0
-    },
-    {
      "post_id": "2125571585709060444",
      "author": "datto_TCG",
      "url": "https://x.com/datto_TCG/status/2125571585709060444",
@@ -2019,12 +2147,20 @@
      "created_at": "2026-11-28T22:18+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
-   "buzz": 2,
+   "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-25T16:47+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "ie14fc07a70",
@@ -2097,12 +2233,20 @@
      "created_at": "2026-11-28T22:18+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i758cf42ca1",
@@ -2314,12 +2458,20 @@
      "created_at": "2026-11-28T22:34+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 102,
    "extracted_by": "ai",
    "first_seen": "2026-11-26T13:02+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i8813abc8f6",
@@ -2376,12 +2528,20 @@
      "created_at": "2026-11-28T22:34+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 33,
    "extracted_by": "ai",
    "first_seen": "2026-11-26T13:02+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "ic9af0bca8b",
@@ -2424,12 +2584,20 @@
      "created_at": "2026-11-28T22:20+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2126815903316890032",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126815903316890032",
+     "created_at": "2026-11-29T08:10+09:00",
+     "likes": 1,
+     "reposts": 0
     }
    ],
    "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "ia0b198d406",
@@ -2452,12 +2620,48 @@
      "created_at": "2026-11-28T08:00+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-28T16:05+09:00",
-   "updated_at": "2026-11-28T16:05+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
+  },
+  {
+   "id": "if61a64d86c",
+   "product": "遊戯王OCG デュエルモンスターズ THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
+   "product_key": "遊戯王ocgデュエルモンスターズthedarksideofdimensions10thanniversarymoviebox",
+   "genre": "tcg",
+   "channel": "unknown",
+   "retailer": "イオン",
+   "apply_start": null,
+   "apply_end": "2026-12-03T19:59+09:00",
+   "apply_url": "https://www.kidsrepublic.jp/campaign/campaign_detail/20261219_yugiohcard",
+   "detail_url": null,
+   "requirements": [],
+   "announce_date": null,
+   "sources": [
+    {
+     "post_id": "2126815903316890032",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126815903316890032",
+     "created_at": "2026-11-29T08:10+09:00",
+     "likes": 1,
+     "reposts": 0
+    }
+   ],
+   "buzz": 1,
+   "extracted_by": "ai",
+   "first_seen": "2026-11-29T11:54+09:00",
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "idab3281539",
@@ -2506,12 +2710,20 @@
      "created_at": "2026-11-28T22:18+09:00",
      "likes": 1,
      "reposts": 1
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 2,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T22:44+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i7002bd1357",
@@ -2591,12 +2803,20 @@
      "created_at": "2026-11-28T23:47+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 2,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T22:44+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i58f92d0550",
@@ -2646,12 +2866,20 @@
      "created_at": "2026-11-28T23:47+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 2,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T22:44+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i608b1004ec",
@@ -2709,12 +2937,20 @@
      "created_at": "2026-11-28T23:47+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 2,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T22:44+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i7f2c20050a",
@@ -2812,12 +3048,20 @@
      "created_at": "2026-11-28T23:31+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 2,
    "extracted_by": "ai",
    "first_seen": "2026-11-25T16:47+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i7383cfa697",
@@ -2908,12 +3152,20 @@
      "created_at": "2026-11-28T23:31+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 2,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i5c285341a9",
@@ -3072,12 +3324,20 @@
      "created_at": "2026-11-28T22:34+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2126815903316890032",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126815903316890032",
+     "created_at": "2026-11-29T08:10+09:00",
+     "likes": 1,
+     "reposts": 0
     }
    ],
    "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i07c8d98aa5",
@@ -3733,12 +3993,20 @@
      "created_at": "2026-11-25T08:00+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2126813391775789203",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126813391775789203",
+     "created_at": "2026-11-29T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 0,
    "extracted_by": "ai",
    "first_seen": "2026-11-25T08:25+09:00",
-   "updated_at": "2026-11-25T08:25+09:00"
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "i0578647abc",
@@ -3955,6 +4223,34 @@
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
    "updated_at": "2026-11-29T01:43+09:00"
+  },
+  {
+   "id": "i4529379286",
+   "product": "ワンピースカードゲーム スタートデッキ【ST-37】【ST-38】・ブースターパック【OP-16】【OP-17】・エクストラブースター Heroines Edition vol.2",
+   "product_key": "ワンピースカードゲームスタートデッキst37st38ブースターパックop16op17エクストラブースターheroineseditionvol2",
+   "genre": "tcg",
+   "channel": "unknown",
+   "retailer": "イトーヨーカドー",
+   "apply_start": null,
+   "apply_end": null,
+   "apply_url": "https://livepocket.jp/e/9w31_1beif",
+   "detail_url": null,
+   "requirements": [],
+   "announce_date": null,
+   "sources": [
+    {
+     "post_id": "2126815903316890032",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2126815903316890032",
+     "created_at": "2026-11-29T08:10+09:00",
+     "likes": 1,
+     "reposts": 0
+    }
+   ],
+   "buzz": 1,
+   "extracted_by": "ai",
+   "first_seen": "2026-11-29T11:54+09:00",
+   "updated_at": "2026-11-29T11:54+09:00"
   },
   {
    "id": "id46c7ccb57",
@@ -4407,30 +4703,30 @@
  ],
  "review": [],
  "meta": {
-  "generated_at": "2026-11-29T01:43+09:00",
+  "generated_at": "2026-11-29T11:54+09:00",
   "site_url": "https://kazfukuda29.github.io/x-lottery-apply/",
   "repo": "kazfukuda29/x-lottery-apply",
   "model": "claude-opus-5-5",
   "last_run": {
-   "fetched": 33,
-   "dropped": 2,
+   "fetched": 15,
+   "dropped": 1,
    "rule": 0,
-   "ai_posts": 31,
+   "ai_posts": 14,
    "ai_failed": 0,
    "store_skipped": 0,
-   "new_items": 3
+   "new_items": 2
   },
   "errors": [],
   "x_usage_today": {
    "date": "2026-11-29",
-   "posts": 83,
-   "requests": 2
+   "posts": 98,
+   "requests": 3
   },
   "ai_usage_today": {
    "date": "2026-11-29",
-   "calls": 7,
-   "input_tokens": 94807,
-   "output_tokens": 10617
+   "calls": 9,
+   "input_tokens": 122959,
+   "output_tokens": 18205
   },
   "accounts": [
    "crashseq",
@@ -4442,11 +4738,11 @@
   ],
   "account_stats": {
    "crashseq": {
-    "items": 30,
-    "only": 6
+    "items": 33,
+    "only": 8
    },
    "premium_kakaku": {
-    "items": 30,
+    "items": 31,
     "only": 6
    },
    "SelectInfoDeals": {
@@ -4468,29 +4764,29 @@
   },
   "account_eval": {
    "window_days": 14,
-   "days_observed": 4,
+   "days_observed": 5,
    "target": 0.95,
    "total": 107,
    "accounts": {
     "crashseq": {
-     "online": 31,
+     "online": 32,
      "only": 6,
-     "posts_per_day": 4.0
+     "posts_per_day": 4.4
     },
     "premium_kakaku": {
-     "online": 32,
+     "online": 33,
      "only": 7,
-     "posts_per_day": 11.6
+     "posts_per_day": 12.0
     },
     "SelectInfoDeals": {
      "online": 84,
      "only": 49,
-     "posts_per_day": 4.2
+     "posts_per_day": 4.4
     },
     "stock_alertv2": {
      "online": 28,
      "only": 4,
-     "posts_per_day": 27.0
+     "posts_per_day": 28.8
     },
     "p_bandai": {
      "online": 5,
@@ -4500,7 +4796,7 @@
     "datto_TCG": {
      "online": 7,
      "only": 1,
-     "posts_per_day": 2.8
+     "posts_per_day": 3.0
     }
    },
    "cover": [
@@ -4545,7 +4841,7 @@
     "p_bandai",
     "datto_TCG"
    ],
-   "evaluated_at": "2026-11-29T01:43+09:00"
+   "evaluated_at": "2026-11-29T11:54+09:00"
   }
  }
 }

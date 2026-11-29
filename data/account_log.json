@@ -30,11 +30,11 @@
    "crashseq": 2
   },
   "2026-11-29": {
-   "premium_kakaku": 7,
-   "stock_alertv2": 10,
-   "datto_tcg": 5,
-   "selectinfodeals": 6,
-   "crashseq": 3,
+   "premium_kakaku": 9,
+   "stock_alertv2": 19,
+   "datto_tcg": 6,
+   "selectinfodeals": 7,
+   "crashseq": 5,
    "p_bandai": 2
   }
  },
@@ -240,6 +240,7 @@
   "i79e3e98254": {
    "authors": [
     "crashseq",
+    "premium_kakaku",
     "selectinfodeals",
     "stock_alertv2"
    ],
@@ -573,6 +574,7 @@
   },
   "ic9af0bca8b": {
    "authors": [
+    "crashseq",
     "selectinfodeals",
     "stock_alertv2"
    ],
