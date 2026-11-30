@@ -43,6 +43,13 @@
    "selectinfodeals": 4,
    "datto_tcg": 1,
    "crashseq": 4
+  },
+  "2026-12-01": {
+   "premium_kakaku": 6,
+   "selectinfodeals": 5,
+   "crashseq": 2,
+   "datto_tcg": 2,
+   "p_bandai": 2
   }
  },
  "items": {
@@ -1016,6 +1023,22 @@
    "first_seen": "2026-11-30T06:37+09:00",
    "apply_end": null,
    "label": "Amazon｜ガンダムカードゲーム ブースターパック Blazing Fist【GD07】 BOX"
+  },
+  "idcc3072b36": {
+   "authors": [
+    "p_bandai"
+   ],
+   "first_seen": "2026-12-01T00:03+09:00",
+   "apply_end": "2026-12-07T15:59+09:00",
+   "label": "プレミアムバンダイ｜機動新世紀ガンダムX"
+  },
+  "i3e1ca5ed3c": {
+   "authors": [
+    "premium_kakaku"
+   ],
+   "first_seen": "2026-12-01T00:03+09:00",
+   "apply_end": "2026-12-06T23:59+09:00",
+   "label": "タカラトミーモール｜ベイブレードX 全39商品（CX-20 カスタマイズセットC・BX-53 オールインワンセットほか）"
   }
  },
  "started": "2026-11-25T08:25+09:00"
