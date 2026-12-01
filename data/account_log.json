@@ -45,11 +45,12 @@
    "crashseq": 4
   },
   "2026-12-01": {
-   "premium_kakaku": 6,
-   "selectinfodeals": 5,
-   "crashseq": 2,
-   "datto_tcg": 2,
-   "p_bandai": 2
+   "premium_kakaku": 12,
+   "selectinfodeals": 7,
+   "crashseq": 5,
+   "datto_tcg": 3,
+   "p_bandai": 3,
+   "stock_alertv2": 34
   }
  },
  "items": {
@@ -294,6 +295,7 @@
   },
   "ib5d3e0e632": {
    "authors": [
+    "premium_kakaku",
     "selectinfodeals",
     "stock_alertv2"
    ],
@@ -543,7 +545,7 @@
    ],
    "first_seen": "2026-11-26T03:32+09:00",
    "apply_end": "2026-11-27T23:59+09:00",
-   "label": "ドラゴンスター｜REACH THE GOD"
+   "label": "ドラゴンスター｜ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック「REACH THE GOD」"
   },
   "i16f5dc661d": {
    "authors": [
@@ -1039,6 +1041,22 @@
    "first_seen": "2026-12-01T00:03+09:00",
    "apply_end": "2026-12-06T23:59+09:00",
    "label": "タカラトミーモール｜ベイブレードX 全39商品（CX-20 カスタマイズセットC・BX-53 オールインワンセットほか）"
+  },
+  "i4cecf19dc2": {
+   "authors": [
+    "stock_alertv2"
+   ],
+   "first_seen": "2026-12-01T19:31+09:00",
+   "apply_end": "2026-12-06T23:59+09:00",
+   "label": "福福トレカ｜ポケモンカードゲーム 拡張パック「30th CELEBRATION」 BOX"
+  },
+  "ib13e434705": {
+   "authors": [
+    "stock_alertv2"
+   ],
+   "first_seen": "2026-12-01T19:31+09:00",
+   "apply_end": "2026-12-25T23:45+09:00",
+   "label": "Luruna Card｜ポケモンカードゲーム プレミアムデッキセット エーフィ・ブラッキー"
   }
  },
  "started": "2026-11-25T08:25+09:00"
