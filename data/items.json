@@ -730,14 +730,6 @@
    "announce_date": null,
    "sources": [
     {
-     "post_id": "2126292525568979317",
-     "author": "premium_kakaku",
-     "url": "https://x.com/premium_kakaku/status/2126292525568979317",
-     "created_at": "2026-11-27T21:30+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
      "post_id": "2126451007244677467",
      "author": "crashseq",
      "url": "https://x.com/crashseq/status/2126451007244677467",
@@ -792,12 +784,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i8e7755d6fa",
@@ -1135,12 +1135,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i2e3890b171",
@@ -1160,14 +1168,6 @@
    ],
    "announce_date": null,
    "sources": [
-    {
-     "post_id": "2126292525568979317",
-     "author": "premium_kakaku",
-     "url": "https://x.com/premium_kakaku/status/2126292525568979317",
-     "created_at": "2026-11-27T21:30+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
     {
      "post_id": "2126451007244677467",
      "author": "crashseq",
@@ -1223,12 +1223,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i5dcc022c5b",
@@ -1286,12 +1294,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "if4555e02a5",
@@ -1349,12 +1365,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i2e381225bd",
@@ -1481,12 +1505,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i602896f68e",
@@ -1544,12 +1576,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i79e3e98254",
@@ -2260,45 +2300,13 @@
    "apply_start": "2026-11-26T11:00+09:00",
    "apply_end": "2026-12-02T23:00+09:00",
    "apply_url": "https://p-bandai.jp/item/item-1000261475/",
-   "detail_url": null,
+   "detail_url": "https://x.com/premium_kakaku/status/2125821092191404538",
    "requirements": [
     "会員登録",
     "クレジットカード"
    ],
    "announce_date": null,
    "sources": [
-    {
-     "post_id": "2125942560430633384",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2125942560430633384",
-     "created_at": "2026-11-26T22:19+09:00",
-     "likes": 1,
-     "reposts": 0
-    },
-    {
-     "post_id": "2126451007244677467",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2126451007244677467",
-     "created_at": "2026-11-28T08:00+09:00",
-     "likes": 1,
-     "reposts": 0
-    },
-    {
-     "post_id": "2126671171768942780",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2126671171768942780",
-     "created_at": "2026-11-28T22:34+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2126813391775789203",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2126813391775789203",
-     "created_at": "2026-11-29T08:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
     {
      "post_id": "2127033405506498963",
      "author": "SelectInfoDeals",
@@ -2330,12 +2338,44 @@
      "created_at": "2026-12-01T08:00+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127725616325873832",
+     "author": "stock_alertv2",
+     "url": "https://x.com/stock_alertv2/status/2127725616325873832",
+     "created_at": "2026-12-01T20:24+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127756875315998760",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756875315998760",
+     "created_at": "2026-12-01T22:29+09:00",
+     "likes": 1,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127783476565053511",
+     "author": "stock_alertv2",
+     "url": "https://x.com/stock_alertv2/status/2127783476565053511",
+     "created_at": "2026-12-02T00:14+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127841924723917279",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2127841924723917279",
+     "created_at": "2026-12-02T04:07+09:00",
+     "likes": 0,
+     "reposts": 2
     }
    ],
-   "buzz": 1,
+   "buzz": 2,
    "extracted_by": "ai",
    "first_seen": "2026-11-26T13:02+09:00",
-   "updated_at": "2026-12-01T19:31+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i8813abc8f6",
@@ -2355,38 +2395,6 @@
    "announce_date": null,
    "sources": [
     {
-     "post_id": "2125942560430633384",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2125942560430633384",
-     "created_at": "2026-11-26T22:19+09:00",
-     "likes": 1,
-     "reposts": 0
-    },
-    {
-     "post_id": "2126451007244677467",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2126451007244677467",
-     "created_at": "2026-11-28T08:00+09:00",
-     "likes": 1,
-     "reposts": 0
-    },
-    {
-     "post_id": "2126671171768942780",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2126671171768942780",
-     "created_at": "2026-11-28T22:34+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2126813391775789203",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2126813391775789203",
-     "created_at": "2026-11-29T08:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
      "post_id": "2127033405506498963",
      "author": "SelectInfoDeals",
      "url": "https://x.com/SelectInfoDeals/status/2127033405506498963",
@@ -2417,12 +2425,44 @@
      "created_at": "2026-12-01T08:00+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127726681565917525",
+     "author": "stock_alertv2",
+     "url": "https://x.com/stock_alertv2/status/2127726681565917525",
+     "created_at": "2026-12-01T20:29+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127756875315998760",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756875315998760",
+     "created_at": "2026-12-01T22:29+09:00",
+     "likes": 1,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127784286262833357",
+     "author": "stock_alertv2",
+     "url": "https://x.com/stock_alertv2/status/2127784286262833357",
+     "created_at": "2026-12-02T00:18+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127841924723917279",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2127841924723917279",
+     "created_at": "2026-12-02T04:07+09:00",
+     "likes": 0,
+     "reposts": 2
     }
    ],
-   "buzz": 1,
+   "buzz": 2,
    "extracted_by": "ai",
    "first_seen": "2026-11-26T13:02+09:00",
-   "updated_at": "2026-12-01T19:31+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "ic9af0bca8b",
@@ -2443,14 +2483,6 @@
    ],
    "announce_date": null,
    "sources": [
-    {
-     "post_id": "2126667540499931607",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2126667540499931607",
-     "created_at": "2026-11-28T22:20+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
     {
      "post_id": "2126815903316890032",
      "author": "crashseq",
@@ -2506,12 +2538,20 @@
      "created_at": "2026-12-01T08:00+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127756753106583936",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756753106583936",
+     "created_at": "2026-12-01T22:28+09:00",
+     "likes": 6,
+     "reposts": 1
     }
    ],
-   "buzz": 1,
+   "buzz": 7,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T19:31+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i2ef86c43a5",
@@ -2553,7 +2593,7 @@
    "apply_start": null,
    "apply_end": "2026-12-03T17:59+09:00",
    "apply_url": "https://geo-online.co.jp/news/792",
-   "detail_url": null,
+   "detail_url": "https://datto-inc.co.jp/tcg/?utm_source=x&utm_medium=social&utm_campaign=night",
    "requirements": [
     "Pontaカード",
     "アプリ会員",
@@ -2568,12 +2608,20 @@
      "created_at": "2026-12-01T00:47+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127741969967550706",
+     "author": "datto_TCG",
+     "url": "https://x.com/datto_TCG/status/2127741969967550706",
+     "created_at": "2026-12-01T21:29+09:00",
+     "likes": 1,
+     "reposts": 0
     }
    ],
-   "buzz": 0,
+   "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-12-01T19:31+09:00",
-   "updated_at": "2026-12-01T19:31+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "ia0b198d406",
@@ -2585,7 +2633,7 @@
    "apply_start": "2026-11-30T11:00+09:00",
    "apply_end": "2026-12-03T17:59+09:00",
    "apply_url": "https://livepocket.jp/e/7-eq7",
-   "detail_url": null,
+   "detail_url": "https://datto-inc.co.jp/tcg/?utm_source=x&utm_medium=social&utm_campaign=night",
    "requirements": [
     "Pontaカード",
     "アプリ会員",
@@ -2624,12 +2672,20 @@
      "created_at": "2026-12-01T00:47+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127741969967550706",
+     "author": "datto_TCG",
+     "url": "https://x.com/datto_TCG/status/2127741969967550706",
+     "created_at": "2026-12-01T21:29+09:00",
+     "likes": 1,
+     "reposts": 0
     }
    ],
    "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-28T16:05+09:00",
-   "updated_at": "2026-12-01T19:31+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i2904e357f5",
@@ -2641,7 +2697,7 @@
    "apply_start": null,
    "apply_end": "2026-12-03T17:59+09:00",
    "apply_url": "https://geo-online.co.jp/news/792",
-   "detail_url": null,
+   "detail_url": "https://datto-inc.co.jp/tcg/?utm_source=x&utm_medium=social&utm_campaign=night",
    "requirements": [
     "Pontaカード",
     "アプリ会員",
@@ -2656,12 +2712,20 @@
      "created_at": "2026-12-01T00:47+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127741969967550706",
+     "author": "datto_TCG",
+     "url": "https://x.com/datto_TCG/status/2127741969967550706",
+     "created_at": "2026-12-01T21:29+09:00",
+     "likes": 1,
+     "reposts": 0
     }
    ],
-   "buzz": 0,
+   "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-12-01T19:31+09:00",
-   "updated_at": "2026-12-01T19:31+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "if61a64d86c",
@@ -2707,22 +2771,6 @@
    ],
    "announce_date": "2026-12-07",
    "sources": [
-    {
-     "post_id": "2126451008004034733",
-     "author": "premium_kakaku",
-     "url": "https://x.com/premium_kakaku/status/2126451008004034733",
-     "created_at": "2026-11-28T08:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2126666975891861732",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2126666975891861732",
-     "created_at": "2026-11-28T22:18+09:00",
-     "likes": 1,
-     "reposts": 1
-    },
     {
      "post_id": "2126813391775789203",
      "author": "crashseq",
@@ -2770,12 +2818,59 @@
      "created_at": "2026-12-01T08:00+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
+    },
+    {
+     "post_id": "2127900555712553397",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2127900555712553397",
+     "created_at": "2026-12-02T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T22:44+09:00",
-   "updated_at": "2026-12-01T19:31+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "ib290edb692",
+   "product": "ヴァイスシュヴァルツ プレミアムブースター「超かぐや姫!」 BOX",
+   "product_key": "ヴァイスシュヴァルツプレミアムブースター超かぐや姫box",
+   "genre": "tcg",
+   "channel": "online",
+   "retailer": "CBトレコロ",
+   "apply_start": null,
+   "apply_end": "2026-12-04T23:59+09:00",
+   "apply_url": "https://www.torecolo.jp/shop/t/t19294/",
+   "detail_url": null,
+   "requirements": [
+    "会員登録",
+    "購入履歴"
+   ],
+   "announce_date": null,
+   "sources": [
+    {
+     "post_id": "2127756875315998760",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756875315998760",
+     "created_at": "2026-12-01T22:29+09:00",
+     "likes": 1,
+     "reposts": 0
+    }
+   ],
+   "buzz": 1,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i6649fdedca",
@@ -2928,7 +3023,7 @@
    "genre": "tcg",
    "channel": "online",
    "retailer": "福福トレカ",
-   "apply_start": null,
+   "apply_start": "2026-11-30T00:00+09:00",
    "apply_end": "2026-12-06T23:59+09:00",
    "apply_url": "https://pokemon.fukufukutoreka.com/lottery/33",
    "detail_url": null,
@@ -2936,7 +3031,7 @@
     "会員登録",
     "購入履歴"
    ],
-   "announce_date": null,
+   "announce_date": "2026-12-07",
    "sources": [
     {
      "post_id": "2127612562749657321",
@@ -2945,12 +3040,231 @@
      "created_at": "2026-12-01T12:55+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127742008039280738",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2127742008039280738",
+     "created_at": "2026-12-01T21:30+09:00",
+     "likes": 3,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
+    },
+    {
+     "post_id": "2127900555712553397",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2127900555712553397",
+     "created_at": "2026-12-02T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
-   "buzz": 0,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-12-01T19:31+09:00",
-   "updated_at": "2026-12-01T19:31+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "i8194e8dff0",
+   "product": "ポケモンカードゲーム 拡張パック「ストームエメラルダ」 BOX",
+   "product_key": "ポケモンカードゲーム拡張パックストームエメラルダbox",
+   "genre": "tcg",
+   "channel": "online",
+   "retailer": "CBトレコロ",
+   "apply_start": "2026-12-01T00:00+09:00",
+   "apply_end": "2026-12-06T23:59+09:00",
+   "apply_url": "https://www.torecolo.jp/shop/form/form.aspx?questionnaire=poke20261201_4",
+   "detail_url": null,
+   "requirements": [
+    "会員登録",
+    "購入履歴"
+   ],
+   "announce_date": null,
+   "sources": [
+    {
+     "post_id": "2127727745631236191",
+     "author": "stock_alertv2",
+     "url": "https://x.com/stock_alertv2/status/2127727745631236191",
+     "created_at": "2026-12-01T20:33+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
+    }
+   ],
+   "buzz": 3,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "i0701d1bfbf",
+   "product": "ポケモンカードゲーム 拡張パック「ニンジャスピナー」 BOX",
+   "product_key": "ポケモンカードゲーム拡張パックニンジャスピナーbox",
+   "genre": "tcg",
+   "channel": "online",
+   "retailer": "CBトレコロ",
+   "apply_start": "2026-12-01T00:00+09:00",
+   "apply_end": "2026-12-06T23:59+09:00",
+   "apply_url": "https://www.torecolo.jp/shop/form/form.aspx?questionnaire=poke20261201_3",
+   "detail_url": null,
+   "requirements": [
+    "会員登録",
+    "購入履歴"
+   ],
+   "announce_date": null,
+   "sources": [
+    {
+     "post_id": "2127727745631236191",
+     "author": "stock_alertv2",
+     "url": "https://x.com/stock_alertv2/status/2127727745631236191",
+     "created_at": "2026-12-01T20:33+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
+    }
+   ],
+   "buzz": 3,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "ibb491d139f",
+   "product": "ポケモンカードゲーム 拡張パック「ハドウシーカー」 BOX",
+   "product_key": "ポケモンカードゲーム拡張パックハドウシーカーbox",
+   "genre": "tcg",
+   "channel": "online",
+   "retailer": "CBトレコロ",
+   "apply_start": "2026-12-01T00:00+09:00",
+   "apply_end": "2026-12-06T23:59+09:00",
+   "apply_url": "https://www.torecolo.jp/shop/form/form.aspx?questionnaire=poke20261201_1",
+   "detail_url": null,
+   "requirements": [
+    "会員登録",
+    "購入履歴"
+   ],
+   "announce_date": null,
+   "sources": [
+    {
+     "post_id": "2127727745631236191",
+     "author": "stock_alertv2",
+     "url": "https://x.com/stock_alertv2/status/2127727745631236191",
+     "created_at": "2026-12-01T20:33+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
+    }
+   ],
+   "buzz": 3,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "i55168da8b5",
+   "product": "ポケモンカードゲーム 拡張パック「ムニキスゼロ」 BOX",
+   "product_key": "ポケモンカードゲーム拡張パックムニキスゼロbox",
+   "genre": "tcg",
+   "channel": "online",
+   "retailer": "CBトレコロ",
+   "apply_start": "2026-12-01T00:00+09:00",
+   "apply_end": "2026-12-06T23:59+09:00",
+   "apply_url": "https://www.torecolo.jp/shop/form/form.aspx?questionnaire=poke20261201_2",
+   "detail_url": null,
+   "requirements": [
+    "会員登録",
+    "購入履歴"
+   ],
+   "announce_date": null,
+   "sources": [
+    {
+     "post_id": "2127727745631236191",
+     "author": "stock_alertv2",
+     "url": "https://x.com/stock_alertv2/status/2127727745631236191",
+     "created_at": "2026-12-01T20:33+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
+    }
+   ],
+   "buzz": 3,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "i641ff2d737",
+   "product": "ヴァイスシュヴァルツ プレミアムブースター「勝利の女神：NIKKE Vol.2」【初版仕様】 BOX",
+   "product_key": "ヴァイスシュヴァルツプレミアムブースター勝利の女神nikkevol2初版仕様box",
+   "genre": "tcg",
+   "channel": "online",
+   "retailer": "CBトレコロ",
+   "apply_start": "2026-11-20T00:00+09:00",
+   "apply_end": "2026-12-06T23:59+09:00",
+   "apply_url": "https://www.torecolo.jp/shop/form/form.aspx?questionnaire=WS20261120",
+   "detail_url": null,
+   "requirements": [
+    "会員登録",
+    "購入履歴"
+   ],
+   "announce_date": null,
+   "sources": [
+    {
+     "post_id": "2127728685306499558",
+     "author": "stock_alertv2",
+     "url": "https://x.com/stock_alertv2/status/2127728685306499558",
+     "created_at": "2026-12-01T20:37+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127756875315998760",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756875315998760",
+     "created_at": "2026-12-01T22:29+09:00",
+     "likes": 1,
+     "reposts": 0
+    }
+   ],
+   "buzz": 1,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "idcc3072b36",
@@ -2990,53 +3304,13 @@
    "apply_start": "2026-12-01T14:00+09:00",
    "apply_end": "2026-12-07T16:59+09:00",
    "apply_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
-   "detail_url": null,
+   "detail_url": "https://datto-inc.co.jp/tcg/?utm_source=x&utm_medium=social&utm_campaign=tcg",
    "requirements": [
     "会員登録",
     "本人確認"
    ],
    "announce_date": "2026-12-16",
    "sources": [
-    {
-     "post_id": "2127027296259231872",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2127027296259231872",
-     "created_at": "2026-11-29T22:10+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127033162660561174",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127033162660561174",
-     "created_at": "2026-11-29T22:33+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127175782283796572",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2127175782283796572",
-     "created_at": "2026-11-30T08:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127391107025871314",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127391107025871314",
-     "created_at": "2026-11-30T22:15+09:00",
-     "likes": 2,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127538171353411599",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2127538171353411599",
-     "created_at": "2026-12-01T08:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
     {
      "post_id": "2127613661455802648",
      "author": "crashseq",
@@ -3060,12 +3334,52 @@
      "created_at": "2026-12-01T14:05+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127741483633832361",
+     "author": "datto_TCG",
+     "url": "https://x.com/datto_TCG/status/2127741483633832361",
+     "created_at": "2026-12-01T21:27+09:00",
+     "likes": 1,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127741969967550706",
+     "author": "datto_TCG",
+     "url": "https://x.com/datto_TCG/status/2127741969967550706",
+     "created_at": "2026-12-01T21:29+09:00",
+     "likes": 1,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127742008039280738",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2127742008039280738",
+     "created_at": "2026-12-01T21:30+09:00",
+     "likes": 3,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
+    },
+    {
+     "post_id": "2127900555712553397",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2127900555712553397",
+     "created_at": "2026-12-02T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T22:44+09:00",
-   "updated_at": "2026-12-01T19:31+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i58f92d0550",
@@ -3077,53 +3391,13 @@
    "apply_start": "2026-12-01T14:00+09:00",
    "apply_end": "2026-12-07T16:59+09:00",
    "apply_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
-   "detail_url": null,
+   "detail_url": "https://datto-inc.co.jp/tcg/?utm_source=x&utm_medium=social&utm_campaign=tcg",
    "requirements": [
     "会員登録",
     "本人確認"
    ],
    "announce_date": "2026-12-16",
    "sources": [
-    {
-     "post_id": "2127027296259231872",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2127027296259231872",
-     "created_at": "2026-11-29T22:10+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127033162660561174",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127033162660561174",
-     "created_at": "2026-11-29T22:33+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127175782283796572",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2127175782283796572",
-     "created_at": "2026-11-30T08:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127391107025871314",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127391107025871314",
-     "created_at": "2026-11-30T22:15+09:00",
-     "likes": 2,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127538171353411599",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2127538171353411599",
-     "created_at": "2026-12-01T08:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
     {
      "post_id": "2127613661455802648",
      "author": "crashseq",
@@ -3147,12 +3421,52 @@
      "created_at": "2026-12-01T14:05+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127741483633832361",
+     "author": "datto_TCG",
+     "url": "https://x.com/datto_TCG/status/2127741483633832361",
+     "created_at": "2026-12-01T21:27+09:00",
+     "likes": 1,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127741969967550706",
+     "author": "datto_TCG",
+     "url": "https://x.com/datto_TCG/status/2127741969967550706",
+     "created_at": "2026-12-01T21:29+09:00",
+     "likes": 1,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127742008039280738",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2127742008039280738",
+     "created_at": "2026-12-01T21:30+09:00",
+     "likes": 3,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
+    },
+    {
+     "post_id": "2127900555712553397",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2127900555712553397",
+     "created_at": "2026-12-02T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T22:44+09:00",
-   "updated_at": "2026-12-01T19:31+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i608b1004ec",
@@ -3172,54 +3486,6 @@
    "announce_date": "2026-12-16",
    "sources": [
     {
-     "post_id": "2127175782283796572",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2127175782283796572",
-     "created_at": "2026-11-30T08:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127379081797026005",
-     "author": "datto_TCG",
-     "url": "https://x.com/datto_TCG/status/2127379081797026005",
-     "created_at": "2026-11-30T21:27+09:00",
-     "likes": 1,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127391107025871314",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127391107025871314",
-     "created_at": "2026-11-30T22:15+09:00",
-     "likes": 2,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127538171353411599",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2127538171353411599",
-     "created_at": "2026-12-01T08:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127605271572914599",
-     "author": "datto_TCG",
-     "url": "https://x.com/datto_TCG/status/2127605271572914599",
-     "created_at": "2026-12-01T12:26+09:00",
-     "likes": 1,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127613661455802648",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2127613661455802648",
-     "created_at": "2026-12-01T13:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
      "post_id": "2127628761113809091",
      "author": "premium_kakaku",
      "url": "https://x.com/premium_kakaku/status/2127628761113809091",
@@ -3234,12 +3500,460 @@
      "created_at": "2026-12-01T14:05+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127741483633832361",
+     "author": "datto_TCG",
+     "url": "https://x.com/datto_TCG/status/2127741483633832361",
+     "created_at": "2026-12-01T21:27+09:00",
+     "likes": 1,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127741969967550706",
+     "author": "datto_TCG",
+     "url": "https://x.com/datto_TCG/status/2127741969967550706",
+     "created_at": "2026-12-01T21:29+09:00",
+     "likes": 1,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127742008039280738",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2127742008039280738",
+     "created_at": "2026-12-01T21:30+09:00",
+     "likes": 3,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
+    },
+    {
+     "post_id": "2127900555712553397",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2127900555712553397",
+     "created_at": "2026-12-02T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
+    },
+    {
+     "post_id": "2127967633702281449",
+     "author": "datto_TCG",
+     "url": "https://x.com/datto_TCG/status/2127967633702281449",
+     "created_at": "2026-12-02T12:26+09:00",
+     "likes": 1,
+     "reposts": 0
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T22:44+09:00",
-   "updated_at": "2026-12-01T19:31+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "i484afdabab",
+   "product": "ワンピースカードゲーム エクストラブースター「ONE PIECE Heroines Edition vol.2」【EB-05】 BOX",
+   "product_key": "ワンピースカードゲームエクストラブースターonepieceheroineseditionvol2eb05box",
+   "genre": "tcg",
+   "channel": "online",
+   "retailer": "DMM通販",
+   "apply_start": null,
+   "apply_end": "2026-12-08T15:00+09:00",
+   "apply_url": "https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fhobby%2F-%2Fdetail%2F%3D%2Fcid%3Dc260404066_lo2609%2F&af_id=stockalertL-001&ch=toolbar&ch_id=link",
+   "detail_url": null,
+   "requirements": [
+    "クレジットカード"
+   ],
+   "announce_date": "2026-12-10",
+   "sources": [
+    {
+     "post_id": "2128053983973650829",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2128053983973650829",
+     "created_at": "2026-12-02T18:09+09:00",
+     "likes": 1,
+     "reposts": 0
+    }
+   ],
+   "buzz": 1,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "i7ccd9cfb7b",
+   "product": "ワンピースカードゲーム スタートデッキEX ルフィ＆エース【ST-30】",
+   "product_key": "ワンピースカードゲームスタートデッキexルフィ&エースst30",
+   "genre": "tcg",
+   "channel": "online",
+   "retailer": "DMM通販",
+   "apply_start": null,
+   "apply_end": "2026-12-08T15:00+09:00",
+   "apply_url": "https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fhobby%2F-%2Fdetail%2F%3D%2Fcid%3Dc260903633_lo2609%2F&af_id=stockalertL-001&ch=toolbar&ch_id=link",
+   "detail_url": null,
+   "requirements": [
+    "クレジットカード"
+   ],
+   "announce_date": "2026-12-10",
+   "sources": [
+    {
+     "post_id": "2128053983973650829",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2128053983973650829",
+     "created_at": "2026-12-02T18:09+09:00",
+     "likes": 1,
+     "reposts": 0
+    }
+   ],
+   "buzz": 1,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "i3450432189",
+   "product": "ワンピースカードゲーム ブースターパック「世界最強の戦士」【OP-17】 BOX",
+   "product_key": "ワンピースカードゲームブースターパック世界最強の戦士op17box",
+   "genre": "tcg",
+   "channel": "online",
+   "retailer": "DMM通販",
+   "apply_start": null,
+   "apply_end": "2026-12-08T15:00+09:00",
+   "apply_url": "https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fhobby%2F-%2Fdetail%2F%3D%2Fcid%3Dc260802008_lo2609%2F&af_id=stockalertL-001&ch=toolbar&ch_id=link",
+   "detail_url": null,
+   "requirements": [
+    "クレジットカード"
+   ],
+   "announce_date": "2026-12-10",
+   "sources": [
+    {
+     "post_id": "2128053983973650829",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2128053983973650829",
+     "created_at": "2026-12-02T18:09+09:00",
+     "likes": 1,
+     "reposts": 0
+    }
+   ],
+   "buzz": 1,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "iacef6e887c",
+   "product": "ワンピースカードゲーム ブースターパック「神の支配」【OP-18】 BOX",
+   "product_key": "ワンピースカードゲームブースターパック神の支配op18box",
+   "genre": "tcg",
+   "channel": "online",
+   "retailer": "DMM通販",
+   "apply_start": null,
+   "apply_end": "2026-12-08T15:00+09:00",
+   "apply_url": "https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fhobby%2F-%2Fdetail%2F%3D%2Fcid%3Dc260903634_lo2609%2F&af_id=stockalertL-001&ch=toolbar&ch_id=link",
+   "detail_url": null,
+   "requirements": [
+    "クレジットカード"
+   ],
+   "announce_date": "2026-12-10",
+   "sources": [
+    {
+     "post_id": "2128053983973650829",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2128053983973650829",
+     "created_at": "2026-12-02T18:09+09:00",
+     "likes": 1,
+     "reposts": 0
+    }
+   ],
+   "buzz": 1,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "i857cb113e8",
+   "product": "ノジマオンライン 2027年新春福袋 ① ゲーム・おもちゃ特典福袋",
+   "product_key": "ノジマオンライン2027年新春福袋1ゲームおもちゃ特典福袋",
+   "genre": "game",
+   "channel": "online",
+   "retailer": "ノジマ",
+   "apply_start": "2026-12-01T00:00+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
+   "detail_url": null,
+   "requirements": [],
+   "announce_date": "2026-12-21",
+   "sources": [
+    {
+     "post_id": "2127755044930175395",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
+     "created_at": "2026-12-01T22:21+09:00",
+     "likes": 6,
+     "reposts": 0
+    }
+   ],
+   "buzz": 6,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "i447ecd6ba2",
+   "product": "ノジマオンライン 2027年新春福袋 ② PS5＋ディスクドライブ福袋",
+   "product_key": "ノジマオンライン2027年新春福袋2ps5+ディスクドライブ福袋",
+   "genre": "game",
+   "channel": "online",
+   "retailer": "ノジマ",
+   "apply_start": "2026-12-01T00:00+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
+   "detail_url": null,
+   "requirements": [],
+   "announce_date": "2026-12-21",
+   "sources": [
+    {
+     "post_id": "2127755044930175395",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
+     "created_at": "2026-12-01T22:21+09:00",
+     "likes": 6,
+     "reposts": 0
+    }
+   ],
+   "buzz": 6,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "ic68d2978f5",
+   "product": "ノジマオンライン 2027年新春福袋 ③ PS5 Pro本体(N)",
+   "product_key": "ノジマオンライン2027年新春福袋3ps5pro本体n",
+   "genre": "game",
+   "channel": "online",
+   "retailer": "ノジマ",
+   "apply_start": "2026-12-01T00:00+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
+   "detail_url": null,
+   "requirements": [],
+   "announce_date": "2026-12-21",
+   "sources": [
+    {
+     "post_id": "2127755044930175395",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
+     "created_at": "2026-12-01T22:21+09:00",
+     "likes": 6,
+     "reposts": 0
+    }
+   ],
+   "buzz": 6,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "i6d00b9414b",
+   "product": "ノジマオンライン 2027年新春福袋 ④ Switch2本体＋アクセサリー2点セット",
+   "product_key": "ノジマオンライン2027年新春福袋4switch2本体+アクセサリー2点セット",
+   "genre": "game",
+   "channel": "online",
+   "retailer": "ノジマ",
+   "apply_start": "2026-12-01T00:00+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
+   "detail_url": null,
+   "requirements": [],
+   "announce_date": "2026-12-21",
+   "sources": [
+    {
+     "post_id": "2127755044930175395",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
+     "created_at": "2026-12-01T22:21+09:00",
+     "likes": 6,
+     "reposts": 0
+    }
+   ],
+   "buzz": 6,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "i8327008512",
+   "product": "ノジマオンライン 2027年新春福袋 ⑤ 超軽量＆光学30倍ズーム ビデオカメラ",
+   "product_key": "ノジマオンライン2027年新春福袋5超軽量&光学30倍ズームビデオカメラ",
+   "genre": "other",
+   "channel": "online",
+   "retailer": "ノジマ",
+   "apply_start": "2026-12-01T00:00+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
+   "detail_url": null,
+   "requirements": [],
+   "announce_date": "2026-12-21",
+   "sources": [
+    {
+     "post_id": "2127755044930175395",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
+     "created_at": "2026-12-01T22:21+09:00",
+     "likes": 6,
+     "reposts": 0
+    }
+   ],
+   "buzz": 6,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "ic57eb424f9",
+   "product": "ノジマオンライン 2027年新春福袋 ⑥ スリム＆高倍率コンデジ",
+   "product_key": "ノジマオンライン2027年新春福袋6スリム&高倍率コンデジ",
+   "genre": "other",
+   "channel": "online",
+   "retailer": "ノジマ",
+   "apply_start": "2026-12-01T00:00+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
+   "detail_url": null,
+   "requirements": [],
+   "announce_date": "2026-12-21",
+   "sources": [
+    {
+     "post_id": "2127755044930175395",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
+     "created_at": "2026-12-01T22:21+09:00",
+     "likes": 6,
+     "reposts": 0
+    }
+   ],
+   "buzz": 6,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "i857c33996f",
+   "product": "ノジマオンライン 2027年新春福袋 ⑦ Vlog・動画も撮れるミラーレス一眼",
+   "product_key": "ノジマオンライン2027年新春福袋7vlog動画も撮れるミラーレス一眼",
+   "genre": "other",
+   "channel": "online",
+   "retailer": "ノジマ",
+   "apply_start": "2026-12-01T00:00+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
+   "detail_url": null,
+   "requirements": [],
+   "announce_date": "2026-12-21",
+   "sources": [
+    {
+     "post_id": "2127755044930175395",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
+     "created_at": "2026-12-01T22:21+09:00",
+     "likes": 6,
+     "reposts": 0
+    }
+   ],
+   "buzz": 6,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "if68a39eecc",
+   "product": "ノジマオンライン 2027年新春福袋 ⑧ 4K高画質 プレミアムビデオカメラ",
+   "product_key": "ノジマオンライン2027年新春福袋84k高画質プレミアムビデオカメラ",
+   "genre": "other",
+   "channel": "online",
+   "retailer": "ノジマ",
+   "apply_start": "2026-12-01T00:00+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
+   "detail_url": null,
+   "requirements": [],
+   "announce_date": "2026-12-21",
+   "sources": [
+    {
+     "post_id": "2127755044930175395",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
+     "created_at": "2026-12-01T22:21+09:00",
+     "likes": 6,
+     "reposts": 0
+    }
+   ],
+   "buzz": 6,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "i09169552be",
+   "product": "ノジマオンライン 2027年新春福袋 ⑨ 大口径レンズ＆大型センサー本格コンデジ",
+   "product_key": "ノジマオンライン2027年新春福袋9大口径レンズ&大型センサー本格コンデジ",
+   "genre": "other",
+   "channel": "online",
+   "retailer": "ノジマ",
+   "apply_start": "2026-12-01T00:00+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
+   "detail_url": null,
+   "requirements": [],
+   "announce_date": "2026-12-21",
+   "sources": [
+    {
+     "post_id": "2127755044930175395",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
+     "created_at": "2026-12-01T22:21+09:00",
+     "likes": 6,
+     "reposts": 0
+    }
+   ],
+   "buzz": 6,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "if403c202ac",
+   "product": "ノジマオンライン 2027年新春福袋（PS5 Pro・Switch2など全9種）",
+   "product_key": "ノジマオンライン2027年新春福袋ps5proswitch2など全9種",
+   "genre": "game",
+   "channel": "online",
+   "retailer": "ノジマ",
+   "apply_start": null,
+   "apply_end": "2026-12-13T23:59+09:00",
+   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/#entry",
+   "detail_url": null,
+   "requirements": [],
+   "announce_date": "2026-12-21",
+   "sources": [
+    {
+     "post_id": "2127779471046643826",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2127779471046643826",
+     "created_at": "2026-12-01T23:58+09:00",
+     "likes": 0,
+     "reposts": 1
+    }
+   ],
+   "buzz": 1,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i7f2c20050a",
@@ -3291,22 +4005,6 @@
    "announce_date": "2026-12-25",
    "sources": [
     {
-     "post_id": "2126666975891861732",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2126666975891861732",
-     "created_at": "2026-11-28T22:18+09:00",
-     "likes": 1,
-     "reposts": 1
-    },
-    {
-     "post_id": "2126685464379932895",
-     "author": "datto_TCG",
-     "url": "https://x.com/datto_TCG/status/2126685464379932895",
-     "created_at": "2026-11-28T23:31+09:00",
-     "likes": 1,
-     "reposts": 0
-    },
-    {
      "post_id": "2126813391775789203",
      "author": "crashseq",
      "url": "https://x.com/crashseq/status/2126813391775789203",
@@ -3353,12 +4051,28 @@
      "created_at": "2026-12-01T08:00+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
+    },
+    {
+     "post_id": "2127900555712553397",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2127900555712553397",
+     "created_at": "2026-12-02T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-25T16:47+09:00",
-   "updated_at": "2026-12-01T19:31+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i7383cfa697",
@@ -3435,22 +4149,6 @@
    "announce_date": "2026-12-25",
    "sources": [
     {
-     "post_id": "2126685464379932895",
-     "author": "datto_TCG",
-     "url": "https://x.com/datto_TCG/status/2126685464379932895",
-     "created_at": "2026-11-28T23:31+09:00",
-     "likes": 1,
-     "reposts": 0
-    },
-    {
-     "post_id": "2126813391775789203",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2126813391775789203",
-     "created_at": "2026-11-29T08:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
      "post_id": "2126961078290821216",
      "author": "stock_alertv2",
      "url": "https://x.com/stock_alertv2/status/2126961078290821216",
@@ -3497,12 +4195,28 @@
      "created_at": "2026-12-01T08:00+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
+    },
+    {
+     "post_id": "2127900555712553397",
+     "author": "crashseq",
+     "url": "https://x.com/crashseq/status/2127900555712553397",
+     "created_at": "2026-12-02T08:00+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T19:31+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "ib13e434705",
@@ -3518,7 +4232,8 @@
    "requirements": [
     "購入履歴",
     "PAY IDフォロー",
-    "レビュー投稿"
+    "レビュー投稿",
+    "フォロー"
    ],
    "announce_date": "2026-12-27",
    "sources": [
@@ -3529,12 +4244,107 @@
      "created_at": "2026-12-01T15:30+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
+    }
+   ],
+   "buzz": 3,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-01T19:31+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "if1ed01fdff",
+   "product": "ポケモンカードゲーム 拡張パック「30th CELEBRATION」 BOX",
+   "product_key": "ポケモンカードゲーム拡張パック30thcelebrationbox",
+   "genre": "tcg",
+   "channel": "online",
+   "retailer": "Luruna Card",
+   "apply_start": "2026-12-01T17:15+09:00",
+   "apply_end": "2026-12-30T23:45+09:00",
+   "apply_url": "https://card.luruna.jp/items/167558822",
+   "detail_url": null,
+   "requirements": [
+    "購入履歴",
+    "フォロー"
+   ],
+   "announce_date": "2026-12-31",
+   "sources": [
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
+    }
+   ],
+   "buzz": 3,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "i1fe2878d18",
+   "product": "ジェラートピケ カプセルトイ エコバッグ ランダム1種",
+   "product_key": "ジェラートピケカプセルトイエコバッグランダム1種",
+   "genre": "goods",
+   "channel": "online",
+   "retailer": "ジェラートピケ",
+   "apply_start": "2027-01-06T12:00+09:00",
+   "apply_end": "2027-01-13T23:59+09:00",
+   "apply_url": null,
+   "detail_url": "https://gelatopique.com/Page/news/detail/261202.aspx",
+   "requirements": [],
+   "announce_date": "2027-01-27",
+   "sources": [
+    {
+     "post_id": "2128042175925727485",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2128042175925727485",
+     "created_at": "2026-12-02T17:22+09:00",
+     "likes": 0,
+     "reposts": 0
     }
    ],
    "buzz": 0,
    "extracted_by": "ai",
-   "first_seen": "2026-12-01T19:31+09:00",
-   "updated_at": "2026-12-01T19:31+09:00"
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
+  },
+  {
+   "id": "i6a19ab9128",
+   "product": "ジェラートピケ ピケベアめじるしチャーム 全6種セット",
+   "product_key": "ジェラートピケピケベアめじるしチャーム全6種セット",
+   "genre": "goods",
+   "channel": "online",
+   "retailer": "ジェラートピケ",
+   "apply_start": "2027-01-06T12:00+09:00",
+   "apply_end": "2027-01-13T23:59+09:00",
+   "apply_url": null,
+   "detail_url": "https://gelatopique.com/Page/news/detail/261202.aspx",
+   "requirements": [],
+   "announce_date": "2027-01-27",
+   "sources": [
+    {
+     "post_id": "2128042175925727485",
+     "author": "premium_kakaku",
+     "url": "https://x.com/premium_kakaku/status/2128042175925727485",
+     "created_at": "2026-12-02T17:22+09:00",
+     "likes": 0,
+     "reposts": 0
+    }
+   ],
+   "buzz": 0,
+   "extracted_by": "ai",
+   "first_seen": "2026-12-02T19:29+09:00",
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i5c285341a9",
@@ -3621,12 +4431,20 @@
      "created_at": "2026-11-30T22:17+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127756875315998760",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756875315998760",
+     "created_at": "2026-12-01T22:29+09:00",
+     "likes": 1,
+     "reposts": 0
     }
    ],
-   "buzz": 0,
+   "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-30T06:37+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i26e6795887",
@@ -3657,12 +4475,20 @@
      "created_at": "2026-11-30T22:17+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127756875315998760",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756875315998760",
+     "created_at": "2026-12-01T22:29+09:00",
+     "likes": 1,
+     "reposts": 0
     }
    ],
-   "buzz": 0,
+   "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-30T06:37+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i1a4a15e2dc",
@@ -3735,12 +4561,20 @@
      "created_at": "2026-11-30T22:17+09:00",
      "likes": 0,
      "reposts": 0
+    },
+    {
+     "post_id": "2127756875315998760",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756875315998760",
+     "created_at": "2026-12-01T22:29+09:00",
+     "likes": 1,
+     "reposts": 0
     }
    ],
    "buzz": 1,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i43adffe94e",
@@ -3914,12 +4748,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "ie09698df2d",
@@ -3960,12 +4802,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "idcaf17d274",
@@ -4006,12 +4856,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i7ceedcdb2e",
@@ -4052,12 +4910,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "ib61b193180",
@@ -4098,12 +4964,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i09ba224c55",
@@ -4144,12 +5018,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i30b4f99b2c",
@@ -4190,12 +5072,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i6ed43a563a",
@@ -4236,12 +5126,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i60b235e941",
@@ -4282,12 +5180,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "if79356c4c1",
@@ -4328,12 +5234,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i47cd656020",
@@ -4374,12 +5288,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i1870648648",
@@ -4420,12 +5342,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i3f4b0e0a01",
@@ -4466,12 +5396,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i888377a642",
@@ -4512,12 +5450,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i1243822827",
@@ -4558,12 +5504,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i821e83d945",
@@ -4632,12 +5586,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i3e288cf2b8",
@@ -4710,12 +5672,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "idb6854821b",
@@ -4808,12 +5778,20 @@
      "created_at": "2026-11-30T22:15+09:00",
      "likes": 2,
      "reposts": 0
+    },
+    {
+     "post_id": "2127755925167747421",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
+     "created_at": "2026-12-01T22:25+09:00",
+     "likes": 2,
+     "reposts": 1
     }
    ],
-   "buzz": 2,
+   "buzz": 3,
    "extracted_by": "ai",
    "first_seen": "2026-11-27T01:39+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i88ff0066a5",
@@ -4886,12 +5864,20 @@
      "created_at": "2026-11-30T22:17+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2127756753106583936",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756753106583936",
+     "created_at": "2026-12-01T22:28+09:00",
+     "likes": 6,
+     "reposts": 1
     }
    ],
-   "buzz": 1,
+   "buzz": 7,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i4756704112",
@@ -4964,12 +5950,20 @@
      "created_at": "2026-11-30T22:17+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2127756753106583936",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756753106583936",
+     "created_at": "2026-12-01T22:28+09:00",
+     "likes": 6,
+     "reposts": 1
     }
    ],
-   "buzz": 1,
+   "buzz": 7,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i2d6b5db1b6",
@@ -5042,12 +6036,20 @@
      "created_at": "2026-11-30T22:17+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2127756753106583936",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756753106583936",
+     "created_at": "2026-12-01T22:28+09:00",
+     "likes": 6,
+     "reposts": 1
     }
    ],
-   "buzz": 1,
+   "buzz": 7,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i4529379286",
@@ -5148,12 +6150,20 @@
      "created_at": "2026-11-30T22:17+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2127756753106583936",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756753106583936",
+     "created_at": "2026-12-01T22:28+09:00",
+     "likes": 6,
+     "reposts": 1
     }
    ],
-   "buzz": 1,
+   "buzz": 7,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "ifbeefa5494",
@@ -5226,12 +6236,20 @@
      "created_at": "2026-11-30T22:17+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2127756753106583936",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756753106583936",
+     "created_at": "2026-12-01T22:28+09:00",
+     "likes": 6,
+     "reposts": 1
     }
    ],
-   "buzz": 1,
+   "buzz": 7,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i54d51f09b0",
@@ -5304,12 +6322,20 @@
      "created_at": "2026-11-30T22:17+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2127756753106583936",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756753106583936",
+     "created_at": "2026-12-01T22:28+09:00",
+     "likes": 6,
+     "reposts": 1
     }
    ],
-   "buzz": 1,
+   "buzz": 7,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i7b2d5c06f7",
@@ -5412,12 +6438,20 @@
      "created_at": "2026-11-30T22:17+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2127756753106583936",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756753106583936",
+     "created_at": "2026-12-01T22:28+09:00",
+     "likes": 6,
+     "reposts": 1
     }
    ],
-   "buzz": 1,
+   "buzz": 7,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "icac25789b0",
@@ -5482,12 +6516,20 @@
      "created_at": "2026-11-30T22:17+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2127756753106583936",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756753106583936",
+     "created_at": "2026-12-01T22:28+09:00",
+     "likes": 6,
+     "reposts": 1
     }
    ],
-   "buzz": 1,
+   "buzz": 7,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i73eca1d0fd",
@@ -5552,12 +6594,20 @@
      "created_at": "2026-11-30T22:17+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2127756753106583936",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756753106583936",
+     "created_at": "2026-12-01T22:28+09:00",
+     "likes": 6,
+     "reposts": 1
     }
    ],
-   "buzz": 1,
+   "buzz": 7,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   },
   {
    "id": "i59033e8d67",
@@ -5630,40 +6680,48 @@
      "created_at": "2026-11-30T22:17+09:00",
      "likes": 1,
      "reposts": 0
+    },
+    {
+     "post_id": "2127756753106583936",
+     "author": "SelectInfoDeals",
+     "url": "https://x.com/SelectInfoDeals/status/2127756753106583936",
+     "created_at": "2026-12-01T22:28+09:00",
+     "likes": 6,
+     "reposts": 1
     }
    ],
-   "buzz": 1,
+   "buzz": 7,
    "extracted_by": "ai",
    "first_seen": "2026-11-24T22:46+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
+   "updated_at": "2026-12-02T19:29+09:00"
   }
  ],
  "review": [],
  "meta": {
-  "generated_at": "2026-12-01T19:31+09:00",
+  "generated_at": "2026-12-02T19:29+09:00",
   "site_url": "https://kazfukuda29.github.io/x-lottery-apply/",
   "repo": "kazfukuda29/x-lottery-apply",
   "model": "claude-opus-5-5",
   "last_run": {
-   "fetched": 47,
-   "dropped": 6,
+   "fetched": 54,
+   "dropped": 11,
    "rule": 0,
-   "ai_posts": 41,
+   "ai_posts": 43,
    "ai_failed": 0,
-   "store_skipped": 2,
-   "new_items": 7
+   "store_skipped": 0,
+   "new_items": 23
   },
   "errors": [],
   "x_usage_today": {
-   "date": "2026-12-01",
-   "posts": 114,
-   "requests": 3
+   "date": "2026-12-02",
+   "posts": 56,
+   "requests": 2
   },
   "ai_usage_today": {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "calls": 7,
-   "input_tokens": 87404,
-   "output_tokens": 16806
+   "input_tokens": 92115,
+   "output_tokens": 19581
   },
   "accounts": [
    "crashseq",
@@ -5675,63 +6733,63 @@
   ],
   "account_stats": {
    "crashseq": {
-    "items": 32,
+    "items": 33,
     "only": 6
    },
    "premium_kakaku": {
-    "items": 31,
-    "only": 6
+    "items": 39,
+    "only": 13
    },
    "SelectInfoDeals": {
-    "items": 68,
-    "only": 34
+    "items": 86,
+    "only": 45
    },
    "stock_alertv2": {
-    "items": 35,
-    "only": 12
+    "items": 42,
+    "only": 8
    },
    "p_bandai": {
     "items": 4,
     "only": 3
    },
    "datto_TCG": {
-    "items": 8,
+    "items": 12,
     "only": 1
    }
   },
   "account_eval": {
    "window_days": 14,
-   "days_observed": 7,
+   "days_observed": 8,
    "target": 0.95,
-   "total": 114,
+   "total": 137,
    "accounts": {
     "crashseq": {
-     "online": 34,
+     "online": 35,
      "only": 5,
      "posts_per_day": 5.1
     },
     "premium_kakaku": {
-     "online": 37,
-     "only": 8,
-     "posts_per_day": 11.9
+     "online": 44,
+     "only": 15,
+     "posts_per_day": 11.6
     },
     "SelectInfoDeals": {
-     "online": 86,
-     "only": 48,
-     "posts_per_day": 4.7
+     "online": 104,
+     "only": 59,
+     "posts_per_day": 4.8
     },
     "stock_alertv2": {
-     "online": 35,
-     "only": 6,
-     "posts_per_day": 33.6
+     "online": 42,
+     "only": 4,
+     "posts_per_day": 33.5
     },
     "p_bandai": {
      "online": 6,
      "only": 3,
-     "posts_per_day": 2.4
+     "posts_per_day": 2.1
     },
     "datto_TCG": {
-     "online": 8,
+     "online": 10,
      "only": 1,
      "posts_per_day": 3.0
     }
@@ -5739,28 +6797,28 @@
    "cover": [
     {
      "handle": "SelectInfoDeals",
-     "adds": 86,
-     "coverage": 0.754
-    },
-    {
-     "handle": "stock_alertv2",
-     "adds": 11,
-     "coverage": 0.851
+     "adds": 104,
+     "coverage": 0.759
     },
     {
      "handle": "premium_kakaku",
-     "adds": 8,
-     "coverage": 0.921
+     "adds": 17,
+     "coverage": 0.883
     },
     {
      "handle": "crashseq",
+     "adds": 7,
+     "coverage": 0.934
+    },
+    {
+     "handle": "stock_alertv2",
      "adds": 5,
-     "coverage": 0.965
+     "coverage": 0.971
     },
     {
      "handle": "p_bandai",
      "adds": 3,
-     "coverage": 0.991
+     "coverage": 0.993
     },
     {
      "handle": "datto_TCG",
@@ -5770,15 +6828,15 @@
    ],
    "keep": [
     "SelectInfoDeals",
-    "stock_alertv2",
     "premium_kakaku",
-    "crashseq"
+    "crashseq",
+    "stock_alertv2"
    ],
    "drop": [
     "p_bandai",
     "datto_TCG"
    ],
-   "evaluated_at": "2026-12-01T19:31+09:00"
+   "evaluated_at": "2026-12-02T19:29+09:00"
   }
  }
 }

@@ -51,6 +51,13 @@
    "datto_tcg": 3,
    "p_bandai": 3,
    "stock_alertv2": 34
+  },
+  "2026-12-02": {
+   "stock_alertv2": 33,
+   "premium_kakaku": 10,
+   "crashseq": 5,
+   "datto_tcg": 3,
+   "selectinfodeals": 5
   }
  },
  "items": {
@@ -576,7 +583,8 @@
     "crashseq",
     "p_bandai",
     "premium_kakaku",
-    "selectinfodeals"
+    "selectinfodeals",
+    "stock_alertv2"
    ],
    "first_seen": "2026-11-26T13:02+09:00",
    "apply_end": "2026-12-02T23:00+09:00",
@@ -587,7 +595,8 @@
     "crashseq",
     "p_bandai",
     "premium_kakaku",
-    "selectinfodeals"
+    "selectinfodeals",
+    "stock_alertv2"
    ],
    "first_seen": "2026-11-26T13:02+09:00",
    "apply_end": "2026-12-02T23:00+09:00",
@@ -920,6 +929,7 @@
   "i58f92d0550": {
    "authors": [
     "crashseq",
+    "datto_tcg",
     "premium_kakaku",
     "selectinfodeals",
     "stock_alertv2"
@@ -931,6 +941,7 @@
   "i55754653fe": {
    "authors": [
     "crashseq",
+    "datto_tcg",
     "premium_kakaku",
     "selectinfodeals",
     "stock_alertv2"
@@ -1044,6 +1055,8 @@
   },
   "i4cecf19dc2": {
    "authors": [
+    "crashseq",
+    "selectinfodeals",
     "stock_alertv2"
    ],
    "first_seen": "2026-12-01T19:31+09:00",
@@ -1052,11 +1065,201 @@
   },
   "ib13e434705": {
    "authors": [
+    "selectinfodeals",
     "stock_alertv2"
    ],
    "first_seen": "2026-12-01T19:31+09:00",
    "apply_end": "2026-12-25T23:45+09:00",
    "label": "Luruna Card｜ポケモンカードゲーム プレミアムデッキセット エーフィ・ブラッキー"
+  },
+  "ibb491d139f": {
+   "authors": [
+    "selectinfodeals",
+    "stock_alertv2"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-06T23:59+09:00",
+   "label": "CBトレコロ｜ポケモンカードゲーム 拡張パック「ハドウシーカー」 BOX"
+  },
+  "i55168da8b5": {
+   "authors": [
+    "selectinfodeals",
+    "stock_alertv2"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-06T23:59+09:00",
+   "label": "CBトレコロ｜ポケモンカードゲーム 拡張パック「ムニキスゼロ」 BOX"
+  },
+  "i0701d1bfbf": {
+   "authors": [
+    "selectinfodeals",
+    "stock_alertv2"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-06T23:59+09:00",
+   "label": "CBトレコロ｜ポケモンカードゲーム 拡張パック「ニンジャスピナー」 BOX"
+  },
+  "i8194e8dff0": {
+   "authors": [
+    "selectinfodeals",
+    "stock_alertv2"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-06T23:59+09:00",
+   "label": "CBトレコロ｜ポケモンカードゲーム 拡張パック「ストームエメラルダ」 BOX"
+  },
+  "i641ff2d737": {
+   "authors": [
+    "selectinfodeals",
+    "stock_alertv2"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-06T23:59+09:00",
+   "label": "CBトレコロ｜ヴァイスシュヴァルツ プレミアムブースター「勝利の女神：NIKKE Vol.2」【初版仕様】 BOX"
+  },
+  "i857cb113e8": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "label": "ノジマ｜ノジマオンライン 2027年新春福袋 ① ゲーム・おもちゃ特典福袋"
+  },
+  "i447ecd6ba2": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "label": "ノジマ｜ノジマオンライン 2027年新春福袋 ② PS5＋ディスクドライブ福袋"
+  },
+  "ic68d2978f5": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "label": "ノジマ｜ノジマオンライン 2027年新春福袋 ③ PS5 Pro本体(N)"
+  },
+  "i6d00b9414b": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "label": "ノジマ｜ノジマオンライン 2027年新春福袋 ④ Switch2本体＋アクセサリー2点セット"
+  },
+  "i8327008512": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "label": "ノジマ｜ノジマオンライン 2027年新春福袋 ⑤ 超軽量＆光学30倍ズーム ビデオカメラ"
+  },
+  "ic57eb424f9": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "label": "ノジマ｜ノジマオンライン 2027年新春福袋 ⑥ スリム＆高倍率コンデジ"
+  },
+  "i857c33996f": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "label": "ノジマ｜ノジマオンライン 2027年新春福袋 ⑦ Vlog・動画も撮れるミラーレス一眼"
+  },
+  "if68a39eecc": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "label": "ノジマ｜ノジマオンライン 2027年新春福袋 ⑧ 4K高画質 プレミアムビデオカメラ"
+  },
+  "i09169552be": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "label": "ノジマ｜ノジマオンライン 2027年新春福袋 ⑨ 大口径レンズ＆大型センサー本格コンデジ"
+  },
+  "if1ed01fdff": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-30T23:45+09:00",
+   "label": "Luruna Card｜ポケモンカードゲーム 拡張パック「30th CELEBRATION」 BOX"
+  },
+  "ib290edb692": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-04T23:59+09:00",
+   "label": "CBトレコロ｜ヴァイスシュヴァルツ プレミアムブースター「超かぐや姫!」 BOX"
+  },
+  "if403c202ac": {
+   "authors": [
+    "premium_kakaku"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "label": "ノジマ｜ノジマオンライン 2027年新春福袋（PS5 Pro・Switch2など全9種）"
+  },
+  "i6a19ab9128": {
+   "authors": [
+    "premium_kakaku"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2027-01-13T23:59+09:00",
+   "label": "ジェラートピケ｜ジェラートピケ ピケベアめじるしチャーム 全6種セット"
+  },
+  "i1fe2878d18": {
+   "authors": [
+    "premium_kakaku"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2027-01-13T23:59+09:00",
+   "label": "ジェラートピケ｜ジェラートピケ カプセルトイ エコバッグ ランダム1種"
+  },
+  "i484afdabab": {
+   "authors": [
+    "premium_kakaku"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-08T15:00+09:00",
+   "label": "DMM通販｜ワンピースカードゲーム エクストラブースター「ONE PIECE Heroines Edition vol."
+  },
+  "i3450432189": {
+   "authors": [
+    "premium_kakaku"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-08T15:00+09:00",
+   "label": "DMM通販｜ワンピースカードゲーム ブースターパック「世界最強の戦士」【OP-17】 BOX"
+  },
+  "i7ccd9cfb7b": {
+   "authors": [
+    "premium_kakaku"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-08T15:00+09:00",
+   "label": "DMM通販｜ワンピースカードゲーム スタートデッキEX ルフィ＆エース【ST-30】"
+  },
+  "iacef6e887c": {
+   "authors": [
+    "premium_kakaku"
+   ],
+   "first_seen": "2026-12-02T19:29+09:00",
+   "apply_end": "2026-12-08T15:00+09:00",
+   "label": "DMM通販｜ワンピースカードゲーム ブースターパック「神の支配」【OP-18】 BOX"
   }
  },
  "started": "2026-11-25T08:25+09:00"
