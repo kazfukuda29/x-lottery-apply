@@ -58,6 +58,14 @@
    "crashseq": 5,
    "datto_tcg": 3,
    "selectinfodeals": 5
+  },
+  "2026-12-03": {
+   "premium_kakaku": 17,
+   "datto_tcg": 7,
+   "selectinfodeals": 9,
+   "stock_alertv2": 20,
+   "crashseq": 6,
+   "p_bandai": 1
   }
  },
  "items": {
@@ -320,6 +328,7 @@
   },
   "icd1a06b5e1": {
    "authors": [
+    "crashseq",
     "selectinfodeals"
    ],
    "first_seen": "2026-11-24T22:46+09:00",
@@ -364,7 +373,7 @@
    ],
    "first_seen": "2026-11-24T22:46+09:00",
    "apply_end": null,
-   "label": "ノジマ｜ワンピースカードゲーム ブースターパック「世界最強の戦士」【OP-17】 BOX"
+   "label": "ノジマ｜ワンピースカードゲーム ブースターパック「世界最強の戦士」【OP-17】 BOX【四次抽選】"
   },
   "ifbeefa5494": {
    "authors": [
@@ -372,7 +381,7 @@
    ],
    "first_seen": "2026-11-24T22:46+09:00",
    "apply_end": null,
-   "label": "Amazon｜ワンピースカードゲーム ブースターパック「世界最強の戦士」【OP-17】 BOX"
+   "label": "Amazon｜ワンピースカードゲーム ブースターパック「世界最強の戦士」【OP-17】 BOX【四次抽選】"
   },
   "i54d51f09b0": {
    "authors": [
@@ -1047,15 +1056,17 @@
   },
   "i3e1ca5ed3c": {
    "authors": [
-    "premium_kakaku"
+    "premium_kakaku",
+    "stock_alertv2"
    ],
    "first_seen": "2026-12-01T00:03+09:00",
    "apply_end": "2026-12-06T23:59+09:00",
-   "label": "タカラトミーモール｜ベイブレードX 全39商品（CX-20 カスタマイズセットC・BX-53 オールインワンセットほか）"
+   "label": "タカラトミーモール｜ベイブレードX クリスマスホビー商品 全14商品（CX-20 カスタマイズセットC・BX-53 オー"
   },
   "i4cecf19dc2": {
    "authors": [
     "crashseq",
+    "premium_kakaku",
     "selectinfodeals",
     "stock_alertv2"
    ],
@@ -1191,6 +1202,7 @@
   },
   "if1ed01fdff": {
    "authors": [
+    "crashseq",
     "selectinfodeals"
    ],
    "first_seen": "2026-12-02T19:29+09:00",
@@ -1231,7 +1243,10 @@
   },
   "i484afdabab": {
    "authors": [
-    "premium_kakaku"
+    "crashseq",
+    "premium_kakaku",
+    "selectinfodeals",
+    "stock_alertv2"
    ],
    "first_seen": "2026-12-02T19:29+09:00",
    "apply_end": "2026-12-08T15:00+09:00",
@@ -1239,15 +1254,21 @@
   },
   "i3450432189": {
    "authors": [
-    "premium_kakaku"
+    "crashseq",
+    "premium_kakaku",
+    "selectinfodeals",
+    "stock_alertv2"
    ],
    "first_seen": "2026-12-02T19:29+09:00",
    "apply_end": "2026-12-08T15:00+09:00",
-   "label": "DMM通販｜ワンピースカードゲーム ブースターパック「世界最強の戦士」【OP-17】 BOX"
+   "label": "DMM通販｜ワンピースカードゲーム ブースターパック「世界最強の戦士」【OP-17】 BOX【四次抽選】"
   },
   "i7ccd9cfb7b": {
    "authors": [
-    "premium_kakaku"
+    "crashseq",
+    "premium_kakaku",
+    "selectinfodeals",
+    "stock_alertv2"
    ],
    "first_seen": "2026-12-02T19:29+09:00",
    "apply_end": "2026-12-08T15:00+09:00",
@@ -1255,11 +1276,260 @@
   },
   "iacef6e887c": {
    "authors": [
-    "premium_kakaku"
+    "crashseq",
+    "premium_kakaku",
+    "selectinfodeals",
+    "stock_alertv2"
    ],
    "first_seen": "2026-12-02T19:29+09:00",
    "apply_end": "2026-12-08T15:00+09:00",
    "label": "DMM通販｜ワンピースカードゲーム ブースターパック「神の支配」【OP-18】 BOX"
+  },
+  "i5c05c17fb6": {
+   "authors": [
+    "crashseq",
+    "premium_kakaku",
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-04T23:59+09:00",
+   "label": "ドラゴンスター｜ポケモンカードゲーム 拡張パック「ハドウシーカー」 BOX"
+  },
+  "i08411803ea": {
+   "authors": [
+    "crashseq",
+    "premium_kakaku",
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-09T23:59+09:00",
+   "label": "DMM通販｜ポケモンカードゲーム 拡張パック「30th CELEBRATION」 BOX"
+  },
+  "i5d4587d4f3": {
+   "authors": [
+    "crashseq",
+    "datto_tcg",
+    "premium_kakaku",
+    "selectinfodeals",
+    "stock_alertv2"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-16T23:59+09:00",
+   "label": "プレミアムバンダイ｜ワンピースカードゲーム ブースターパック「世界最強の戦士」【OP-17】 BOX【四次抽選】"
+  },
+  "ie212ce182a": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": null,
+   "label": "ノジマ｜ワンピースカードゲーム 関連商品（招待制販売）"
+  },
+  "i9ac9c40d47": {
+   "authors": [
+    "premium_kakaku",
+    "selectinfodeals",
+    "stock_alertv2"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-04T21:30+09:00",
+   "label": "ヤマシロヤ オンラインショップ｜ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック「REACH "
+  },
+  "i6f6f2c17de": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-04T21:30+09:00",
+   "label": "ヤマシロヤ オンラインショップ｜UNION ARENA ブースターパック「ウマ娘 プリティーダービー」【UA59BT】 "
+  },
+  "i2fa86f0d34": {
+   "authors": [
+    "premium_kakaku",
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-08T15:00+09:00",
+   "label": "DMM通販｜ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック「CROSS FORCE」【FB1"
+  },
+  "i66cde8a65e": {
+   "authors": [
+    "premium_kakaku",
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-08T15:00+09:00",
+   "label": "DMM通販｜ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック「BRIGHTNESS OF HO"
+  },
+  "i375f0ecc9b": {
+   "authors": [
+    "premium_kakaku",
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-08T15:00+09:00",
+   "label": "DMM通販｜ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック「DUAL EVOLUTION」【"
+  },
+  "i639ff7a1f0": {
+   "authors": [
+    "premium_kakaku",
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-08T15:00+09:00",
+   "label": "DMM通販｜ドラゴンボールスーパーカードゲーム フュージョンワールド STORY BOOSTER 01【ST01】 BO"
+  },
+  "i7cdb9e534d": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-08T15:00+09:00",
+   "label": "DMM通販｜ベイブレードX 各種（UX-11・BX-31・BX-52・BX-53・BX-54・BX-56・CX-20・U"
+  },
+  "i98f501b140": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-08T15:00+09:00",
+   "label": "DMM通販｜デュエル・マスターズ DM26-EX4 デュエキング FOREVER 2026 BOX"
+  },
+  "i30b2831e93": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-08T15:00+09:00",
+   "label": "DMM通販｜ディズニー・ロルカナ・TCG ブースターパック「ハイペリアシティ」 BOX"
+  },
+  "ie2a4af3a13": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": null,
+   "label": "ノジマ｜ドラゴンボールスーパーカードゲーム・ベイブレード関連商品（招待制販売）"
+  },
+  "ie850797772": {
+   "authors": [
+    "premium_kakaku"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-08T15:00+09:00",
+   "label": "DMM通販｜ベイブレードX クリスマスホビー商品 全14商品（CX-20 カスタマイズセットC・BX-53 オールインワ"
+  },
+  "ibf0a8710f5": {
+   "authors": [
+    "stock_alertv2"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-04T21:00+09:00",
+   "label": "プラネットポケット｜プラネットポケット 福袋2027 ワンピースカードゲーム版（二次抽選）"
+  },
+  "icb72d82447": {
+   "authors": [
+    "stock_alertv2"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-20T23:59+09:00",
+   "label": "エディオン｜MGSD福袋 3点セット（フリーダム・デスティニー・バルバトス）"
+  },
+  "iee099c5c07": {
+   "authors": [
+    "stock_alertv2"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-07T15:00+09:00",
+   "label": "プレミアムバンダイ｜HG 1/144 ガンダムアシュタロン"
+  },
+  "i7cc48dfd19": {
+   "authors": [
+    "crashseq"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-04T21:00+09:00",
+   "label": "プラネットポケット｜ポケモンカードゲーム・ワンピースカードゲーム 福袋2027（二次）"
+  },
+  "i95d2742af6": {
+   "authors": [
+    "crashseq"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-04T21:30+09:00",
+   "label": "ヤマシロヤ オンライン｜ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック「REACH THE "
+  },
+  "ib400bfb09c": {
+   "authors": [
+    "crashseq"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-04T21:30+09:00",
+   "label": "ヤマシロヤ オンライン｜UNION ARENA ブースターパック「ウマ娘 プリティーダービー」【UA59BT】 BOX"
+  },
+  "i118d37538f": {
+   "authors": [
+    "crashseq"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": null,
+   "label": "ナムコパークス オンラインストア｜ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック「REACH"
+  },
+  "i54de05404c": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-04T21:00+09:00",
+   "label": "プラネットポケット｜ポケモンカードゲーム プラポケ福袋2027 二次抽選"
+  },
+  "i01f23f8439": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-07T23:59+09:00",
+   "label": "トレカショップ DANDAN BASE店｜ポケモンカードゲーム 30th CELEBRATION FUTURISTIC "
+  },
+  "i4538737002": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-09T23:59+09:00",
+   "label": "ガンギHOBBYSHOP｜ポケモンカードゲーム デッキビルドBOX「ステラミラクル」"
+  },
+  "if9f3bd8084": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-04T21:00+09:00",
+   "label": "トレカショップ☆プラネットポケット｜プラポケ福袋2027 ONE PIECEカード（二次抽選）"
+  },
+  "i74ad95c101": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-08T15:00+09:00",
+   "label": "DMM通販｜ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック CROSS FORCE［FB10"
+  },
+  "ic1e909ee8f": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": "2026-12-08T15:00+09:00",
+   "label": "DMM通販｜ベイブレードX 各種（UX-11 インパクトドレイク・BX-53 オールインワンセット・CX-20 カスタマ"
+  },
+  "i8ae21adbb9": {
+   "authors": [
+    "selectinfodeals"
+   ],
+   "first_seen": "2026-12-03T23:49+09:00",
+   "apply_end": null,
+   "label": "ノジマ｜ドラゴンボールスーパーカードゲーム関連・ベイブレード関連（【2026年12月度】シークレット販売会）"
   }
  },
  "started": "2026-11-25T08:25+09:00"
