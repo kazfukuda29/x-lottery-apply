@@ -1,8 +1,8 @@
 {
  "x_usage": {
-  "date": "2026-12-03",
-  "posts": 60,
-  "requests": 2
+  "date": "2026-12-04",
+  "posts": 0,
+  "requests": 0
  },
  "since_ids": {
   "01682e3129a9": "2128498149354504585"
@@ -601,14 +601,15 @@
   "p_bandai": "2026-11-25T08:25+09:00",
   "datto_tcg": "2026-11-25T08:25+09:00"
  },
- "last_digest_date": "2026-12-03",
+ "last_digest_date": "2026-12-04",
  "last_discover_date": "2026-12-01",
- "last_digest_at": "2026-12-03T23:49+09:00",
+ "last_digest_at": "2026-12-04T19:58+09:00",
  "account_review": {
   "last_drop": [
    "datto_tcg",
    "p_bandai"
   ],
   "notified": []
- }
+ },
+ "last_error_notified": "2026-12-04"
 }
