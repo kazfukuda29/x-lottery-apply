@@ -5023,7 +5023,7 @@
  ],
  "review": [],
  "meta": {
-  "generated_at": "2026-12-06T06:48+09:00",
+  "generated_at": "2026-12-06T12:05+09:00",
   "site_url": "https://kazfukuda29.github.io/x-lottery-apply/",
   "repo": "kazfukuda29/x-lottery-apply",
   "model": "claude-opus-5-5",
@@ -5086,7 +5086,7 @@
   },
   "account_eval": {
    "window_days": 14,
-   "days_observed": 11,
+   "days_observed": 12,
    "target": 0.95,
    "total": 166,
    "accounts": {
@@ -5163,7 +5163,7 @@
     "p_bandai",
     "datto_TCG"
    ],
-   "evaluated_at": "2026-12-06T06:48+09:00"
+   "evaluated_at": "2026-12-06T12:05+09:00"
   }
  }
 }
