@@ -601,15 +601,19 @@
   "p_bandai": "2026-11-25T08:25+09:00",
   "datto_tcg": "2026-11-25T08:25+09:00"
  },
- "last_digest_date": "2026-12-06",
+ "last_digest_date": "2026-12-07",
  "last_discover_date": "2026-12-01",
- "last_digest_at": "2026-12-06T12:05+09:00",
+ "last_digest_at": "2026-12-07T12:09+09:00",
  "account_review": {
   "last_drop": [
    "datto_tcg",
    "p_bandai"
   ],
-  "notified": []
+  "notified": [
+   "datto_tcg",
+   "p_bandai"
+  ],
+  "ready_notified": true
  },
  "last_error_notified": "2026-12-07"
 }
