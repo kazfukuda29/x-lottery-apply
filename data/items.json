@@ -3147,7 +3147,7 @@
  ],
  "review": [],
  "meta": {
-  "generated_at": "2026-12-08T16:28+09:00",
+  "generated_at": "2026-12-09T05:08+09:00",
   "site_url": "https://kazfukuda29.github.io/x-lottery-apply/",
   "repo": "kazfukuda29/x-lottery-apply",
   "model": "claude-opus-5-5",
@@ -3164,7 +3164,7 @@
    "X APIのクレジットが不足しています: {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}"
   ],
   "x_usage_today": {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "posts": 0,
    "requests": 0
   },
@@ -3212,25 +3212,25 @@
    "window_days": 14,
    "days_observed": 14,
    "target": 0.95,
-   "total": 166,
+   "total": 124,
    "accounts": {
     "crashseq": {
-     "online": 48,
+     "online": 37,
      "only": 9,
      "posts_per_day": 5.2
     },
     "premium_kakaku": {
-     "online": 54,
-     "only": 11,
+     "online": 44,
+     "only": 9,
      "posts_per_day": 12.2
     },
     "SelectInfoDeals": {
-     "online": 129,
-     "only": 70,
+     "online": 90,
+     "only": 43,
      "posts_per_day": 5.2
     },
     "stock_alertv2": {
-     "online": 52,
+     "online": 45,
      "only": 7,
      "posts_per_day": 32.0
     },
@@ -3240,7 +3240,7 @@
      "posts_per_day": 2.0
     },
     "datto_TCG": {
-     "online": 11,
+     "online": 10,
      "only": 1,
      "posts_per_day": 3.4
     }
@@ -3248,28 +3248,28 @@
    "cover": [
     {
      "handle": "SelectInfoDeals",
-     "adds": 129,
-     "coverage": 0.777
-    },
-    {
-     "handle": "premium_kakaku",
-     "adds": 14,
-     "coverage": 0.861
-    },
-    {
-     "handle": "crashseq",
-     "adds": 11,
-     "coverage": 0.928
+     "adds": 90,
+     "coverage": 0.726
     },
     {
      "handle": "stock_alertv2",
-     "adds": 8,
-     "coverage": 0.976
+     "adds": 12,
+     "coverage": 0.823
+    },
+    {
+     "handle": "crashseq",
+     "adds": 9,
+     "coverage": 0.895
+    },
+    {
+     "handle": "premium_kakaku",
+     "adds": 9,
+     "coverage": 0.968
     },
     {
      "handle": "p_bandai",
      "adds": 3,
-     "coverage": 0.994
+     "coverage": 0.992
     },
     {
      "handle": "datto_TCG",
@@ -3279,15 +3279,15 @@
    ],
    "keep": [
     "SelectInfoDeals",
-    "premium_kakaku",
+    "stock_alertv2",
     "crashseq",
-    "stock_alertv2"
+    "premium_kakaku"
    ],
    "drop": [
     "p_bandai",
     "datto_TCG"
    ],
-   "evaluated_at": "2026-12-08T16:28+09:00"
+   "evaluated_at": "2026-12-09T05:08+09:00"
   }
  }
 }
