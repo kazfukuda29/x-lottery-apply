@@ -545,64 +545,6 @@
    "updated_at": "2026-12-03T23:49+09:00"
   },
   {
-   "id": "iee099c5c07",
-   "product": "HG 1/144 ガンダムアシュタロン",
-   "product_key": "hg1144ガンダムアシュタロン",
-   "genre": "hobby",
-   "channel": "online",
-   "retailer": "プレミアムバンダイ",
-   "apply_start": null,
-   "apply_end": "2026-12-07T15:00+09:00",
-   "apply_url": "https://p-bandai.jp/item/item-1000261225/",
-   "detail_url": null,
-   "requirements": [
-    "会員登録"
-   ],
-   "announce_date": null,
-   "sources": [
-    {
-     "post_id": "2128412786292113883",
-     "author": "stock_alertv2",
-     "url": "https://x.com/stock_alertv2/status/2128412786292113883",
-     "created_at": "2026-12-03T17:55+09:00",
-     "likes": 0,
-     "reposts": 0
-    }
-   ],
-   "buzz": 0,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-03T23:49+09:00",
-   "updated_at": "2026-12-03T23:49+09:00"
-  },
-  {
-   "id": "idcc3072b36",
-   "product": "機動新世紀ガンダムX",
-   "product_key": "機動新世紀ガンダムx",
-   "genre": "hobby",
-   "channel": "online",
-   "retailer": "プレミアムバンダイ",
-   "apply_start": null,
-   "apply_end": "2026-12-07T15:59+09:00",
-   "apply_url": null,
-   "detail_url": "https://p-bn.jp/su/1326ysim38b/",
-   "requirements": [],
-   "announce_date": null,
-   "sources": [
-    {
-     "post_id": "2127251323934630294",
-     "author": "p_bandai",
-     "url": "https://x.com/p_bandai/status/2127251323934630294",
-     "created_at": "2026-11-30T13:00+09:00",
-     "likes": 197,
-     "reposts": 36
-    }
-   ],
-   "buzz": 233,
-   "extracted_by": "rule",
-   "first_seen": "2026-12-01T00:03+09:00",
-   "updated_at": "2026-12-01T00:03+09:00"
-  },
-  {
    "id": "i55754653fe",
    "product": "ポケモンカードゲーム 30th CELEBRATION FUTURISTIC BOX",
    "product_key": "ポケモンカードゲーム30thcelebrationfuturisticbox",
@@ -2558,7 +2500,7 @@
  ],
  "review": [],
  "meta": {
-  "generated_at": "2026-12-10T08:14+09:00",
+  "generated_at": "2026-12-10T22:52+09:00",
   "site_url": "https://kazfukuda29.github.io/x-lottery-apply/",
   "repo": "kazfukuda29/x-lottery-apply",
   "model": "claude-opus-5-5",
@@ -2607,12 +2549,12 @@
     "only": 22
    },
    "stock_alertv2": {
-    "items": 13,
-    "only": 2
+    "items": 12,
+    "only": 1
    },
    "p_bandai": {
-    "items": 1,
-    "only": 1
+    "items": 0,
+    "only": 0
    },
    "datto_TCG": {
     "items": 7,
@@ -2623,30 +2565,30 @@
    "window_days": 14,
    "days_observed": 14,
    "target": 0.95,
-   "total": 106,
+   "total": 104,
    "accounts": {
     "crashseq": {
-     "online": 30,
+     "online": 28,
      "only": 4,
      "posts_per_day": 5.2
     },
     "premium_kakaku": {
-     "online": 37,
+     "online": 35,
      "only": 5,
      "posts_per_day": 12.2
     },
     "SelectInfoDeals": {
-     "online": 84,
+     "online": 82,
      "only": 41,
      "posts_per_day": 5.2
     },
     "stock_alertv2": {
-     "online": 38,
+     "online": 36,
      "only": 5,
      "posts_per_day": 32.0
     },
     "p_bandai": {
-     "online": 6,
+     "online": 4,
      "only": 3,
      "posts_per_day": 2.0
     },
@@ -2659,18 +2601,18 @@
    "cover": [
     {
      "handle": "SelectInfoDeals",
-     "adds": 84,
-     "coverage": 0.792
+     "adds": 82,
+     "coverage": 0.788
     },
     {
      "handle": "stock_alertv2",
      "adds": 9,
-     "coverage": 0.877
+     "coverage": 0.875
     },
     {
      "handle": "premium_kakaku",
      "adds": 5,
-     "coverage": 0.925
+     "coverage": 0.923
     },
     {
      "handle": "crashseq",
@@ -2680,7 +2622,7 @@
     {
      "handle": "p_bandai",
      "adds": 3,
-     "coverage": 0.991
+     "coverage": 0.99
     },
     {
      "handle": "datto_TCG",
@@ -2698,7 +2640,7 @@
     "p_bandai",
     "datto_TCG"
    ],
-   "evaluated_at": "2026-12-10T08:14+09:00"
+   "evaluated_at": "2026-12-10T22:52+09:00"
   }
  }
 }
