@@ -1,6 +1,6 @@
 {
  "x_usage": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "posts": 0,
   "requests": 0
  },
@@ -601,9 +601,9 @@
   "p_bandai": "2026-11-25T08:25+09:00",
   "datto_tcg": "2026-11-25T08:25+09:00"
  },
- "last_digest_date": "2026-12-10",
+ "last_digest_date": "2026-12-11",
  "last_discover_date": "2026-12-01",
- "last_digest_at": "2026-12-10T08:14+09:00",
+ "last_digest_at": "2026-12-11T16:01+09:00",
  "account_review": {
   "last_drop": [
    "datto_tcg",
@@ -615,5 +615,5 @@
   ],
   "ready_notified": true
  },
- "last_error_notified": "2026-12-10"
+ "last_error_notified": "2026-12-11"
 }

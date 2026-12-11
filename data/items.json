@@ -1,36 +1,6 @@
 {
  "items": [
   {
-   "id": "i0c4a28edb0",
-   "product": "RICOH GR IV HDF",
-   "product_key": "ricohgrivhdf",
-   "genre": "other",
-   "channel": "online",
-   "retailer": "リコーイメージングストア",
-   "apply_start": null,
-   "apply_end": "2026-11-30T12:00+09:00",
-   "apply_url": "https://forms.gle/U2qviyLQNcnzPkqn6",
-   "detail_url": null,
-   "requirements": [
-    "会員登録"
-   ],
-   "announce_date": "2026-12-07",
-   "sources": [
-    {
-     "post_id": "2126711348969283917",
-     "author": "premium_kakaku",
-     "url": "https://x.com/premium_kakaku/status/2126711348969283917",
-     "created_at": "2026-11-29T01:14+09:00",
-     "likes": 0,
-     "reposts": 0
-    }
-   ],
-   "buzz": 0,
-   "extracted_by": "ai",
-   "first_seen": "2026-11-29T01:43+09:00",
-   "updated_at": "2026-11-29T01:43+09:00"
-  },
-  {
    "id": "i6bceb76e05",
    "product": "ピカピカボックス2027",
    "product_key": "ピカピカボックス2027",
@@ -165,93 +135,6 @@
    "extracted_by": "ai",
    "first_seen": "2026-11-28T16:05+09:00",
    "updated_at": "2026-11-30T12:14+09:00"
-  },
-  {
-   "id": "idab3281539",
-   "product": "ポケモンカードゲーム 拡張パック「ハドウシーカー」 BOX",
-   "product_key": "ポケモンカードゲーム拡張パックハドウシーカーbox",
-   "genre": "tcg",
-   "channel": "online",
-   "retailer": "DMM通販",
-   "apply_start": "2026-11-27T00:00+09:00",
-   "apply_end": "2026-12-03T23:59+09:00",
-   "apply_url": "https://myca.dmm.com/campaign/k29-4t-8r",
-   "detail_url": "https://x.com/premium_kakaku/status/2126451008004034733",
-   "requirements": [
-    "購入履歴",
-    "会員登録"
-   ],
-   "announce_date": "2026-12-07",
-   "sources": [
-    {
-     "post_id": "2127900555712553397",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2127900555712553397",
-     "created_at": "2026-12-02T08:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2128115607598231968",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2128115607598231968",
-     "created_at": "2026-12-02T22:14+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2128132849815736737",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2128132849815736737",
-     "created_at": "2026-12-02T23:23+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2128210070836277709",
-     "author": "premium_kakaku",
-     "url": "https://x.com/premium_kakaku/status/2128210070836277709",
-     "created_at": "2026-12-03T04:29+09:00",
-     "likes": 1,
-     "reposts": 2
-    },
-    {
-     "post_id": "2128262952578957407",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2128262952578957407",
-     "created_at": "2026-12-03T08:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2128398838608363721",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2128398838608363721",
-     "created_at": "2026-12-03T17:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2128466833204494430",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2128466833204494430",
-     "created_at": "2026-12-03T21:30+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2128487334199115921",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2128487334199115921",
-     "created_at": "2026-12-03T22:51+09:00",
-     "likes": 2,
-     "reposts": 0
-    }
-   ],
-   "buzz": 3,
-   "extracted_by": "ai",
-   "first_seen": "2026-11-27T22:44+09:00",
-   "updated_at": "2026-12-03T23:49+09:00"
   },
   {
    "id": "i6f6f2c17de",
@@ -419,129 +302,6 @@
    "buzz": 2,
    "extracted_by": "ai",
    "first_seen": "2026-12-03T23:49+09:00",
-   "updated_at": "2026-12-03T23:49+09:00"
-  },
-  {
-   "id": "i3e1ca5ed3c",
-   "product": "ベイブレードX クリスマスホビー商品 全14商品（CX-20 カスタマイズセットC・BX-53 オールインワンセットほか）",
-   "product_key": "ベイブレードxクリスマスホビー商品全14商品cx20カスタマイズセットcbx53オールインワンセットほか",
-   "genre": "hobby",
-   "channel": "online",
-   "retailer": "タカラトミーモール",
-   "apply_start": null,
-   "apply_end": "2026-12-06T23:59+09:00",
-   "apply_url": "https://takaratomymall.jp/shop/e/eBeyLsale/",
-   "detail_url": null,
-   "requirements": [],
-   "announce_date": "2026-12-07",
-   "sources": [
-    {
-     "post_id": "2127307283537518820",
-     "author": "premium_kakaku",
-     "url": "https://x.com/premium_kakaku/status/2127307283537518820",
-     "created_at": "2026-11-30T16:42+09:00",
-     "likes": 0,
-     "reposts": 1
-    },
-    {
-     "post_id": "2128331603403579851",
-     "author": "stock_alertv2",
-     "url": "https://x.com/stock_alertv2/status/2128331603403579851",
-     "created_at": "2026-12-03T12:32+09:00",
-     "likes": 0,
-     "reposts": 0
-    }
-   ],
-   "buzz": 1,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-01T00:03+09:00",
-   "updated_at": "2026-12-03T23:49+09:00"
-  },
-  {
-   "id": "i4cecf19dc2",
-   "product": "ポケモンカードゲーム 拡張パック「30th CELEBRATION」 BOX",
-   "product_key": "ポケモンカードゲーム拡張パック30thcelebrationbox",
-   "genre": "tcg",
-   "channel": "online",
-   "retailer": "福福トレカ",
-   "apply_start": "2026-11-30T00:00+09:00",
-   "apply_end": "2026-12-06T23:59+09:00",
-   "apply_url": "https://pokemon.fukufukutoreka.com/lottery/33",
-   "detail_url": null,
-   "requirements": [
-    "会員登録",
-    "購入履歴"
-   ],
-   "announce_date": "2026-12-07",
-   "sources": [
-    {
-     "post_id": "2127612562749657321",
-     "author": "stock_alertv2",
-     "url": "https://x.com/stock_alertv2/status/2127612562749657321",
-     "created_at": "2026-12-01T12:55+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127742008039280738",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2127742008039280738",
-     "created_at": "2026-12-01T21:30+09:00",
-     "likes": 3,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127755925167747421",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
-     "created_at": "2026-12-01T22:25+09:00",
-     "likes": 2,
-     "reposts": 1
-    },
-    {
-     "post_id": "2127900555712553397",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2127900555712553397",
-     "created_at": "2026-12-02T08:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2128132849815736737",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2128132849815736737",
-     "created_at": "2026-12-02T23:23+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2128262952578957407",
-     "author": "crashseq",
-     "url": "https://x.com/crashseq/status/2128262952578957407",
-     "created_at": "2026-12-03T08:00+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2128262955682951428",
-     "author": "premium_kakaku",
-     "url": "https://x.com/premium_kakaku/status/2128262955682951428",
-     "created_at": "2026-12-03T08:00+09:00",
-     "likes": 0,
-     "reposts": 1
-    },
-    {
-     "post_id": "2128487334199115921",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2128487334199115921",
-     "created_at": "2026-12-03T22:51+09:00",
-     "likes": 2,
-     "reposts": 0
-    }
-   ],
-   "buzz": 3,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-01T19:31+09:00",
    "updated_at": "2026-12-03T23:49+09:00"
   },
   {
@@ -1127,37 +887,6 @@
     }
    ],
    "buzz": 1,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-03T23:49+09:00",
-   "updated_at": "2026-12-03T23:49+09:00"
-  },
-  {
-   "id": "i7cdb9e534d",
-   "product": "ベイブレードX 各種（UX-11・BX-31・BX-52・BX-53・BX-54・BX-56・CX-20・UX-21ほか）",
-   "product_key": "ベイブレードx各種ux11bx31bx52bx53bx54bx56cx20ux21ほか",
-   "genre": "hobby",
-   "channel": "online",
-   "retailer": "DMM通販",
-   "apply_start": "2026-12-02T15:00+09:00",
-   "apply_end": "2026-12-08T15:00+09:00",
-   "apply_url": "https://www.dmm.com/mono/hobby/-/list/=/article=keyword/id=309293/",
-   "detail_url": null,
-   "requirements": [
-    "会員登録",
-    "クレジットカード"
-   ],
-   "announce_date": null,
-   "sources": [
-    {
-     "post_id": "2128133777679671495",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2128133777679671495",
-     "created_at": "2026-12-02T23:26+09:00",
-     "likes": 2,
-     "reposts": 0
-    }
-   ],
-   "buzz": 2,
    "extracted_by": "ai",
    "first_seen": "2026-12-03T23:49+09:00",
    "updated_at": "2026-12-03T23:49+09:00"
@@ -2500,7 +2229,7 @@
  ],
  "review": [],
  "meta": {
-  "generated_at": "2026-12-10T22:52+09:00",
+  "generated_at": "2026-12-11T16:01+09:00",
   "site_url": "https://kazfukuda29.github.io/x-lottery-apply/",
   "repo": "kazfukuda29/x-lottery-apply",
   "model": "claude-opus-5-5",
@@ -2517,7 +2246,7 @@
    "X APIのクレジットが不足しています: {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}"
   ],
   "x_usage_today": {
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "posts": 0,
    "requests": 0
   },
@@ -2537,19 +2266,19 @@
   ],
   "account_stats": {
    "crashseq": {
-    "items": 17,
+    "items": 15,
     "only": 1
    },
    "premium_kakaku": {
-    "items": 21,
-    "only": 6
+    "items": 17,
+    "only": 5
    },
    "SelectInfoDeals": {
-    "items": 44,
-    "only": 22
+    "items": 41,
+    "only": 21
    },
    "stock_alertv2": {
-    "items": 12,
+    "items": 10,
     "only": 1
    },
    "p_bandai": {
@@ -2565,35 +2294,35 @@
    "window_days": 14,
    "days_observed": 14,
    "target": 0.95,
-   "total": 104,
+   "total": 72,
    "accounts": {
     "crashseq": {
-     "online": 28,
+     "online": 20,
      "only": 4,
      "posts_per_day": 5.2
     },
     "premium_kakaku": {
-     "online": 35,
+     "online": 23,
      "only": 5,
      "posts_per_day": 12.2
     },
     "SelectInfoDeals": {
-     "online": 82,
-     "only": 41,
+     "online": 51,
+     "only": 25,
      "posts_per_day": 5.2
     },
     "stock_alertv2": {
-     "online": 36,
+     "online": 27,
      "only": 5,
      "posts_per_day": 32.0
     },
     "p_bandai": {
-     "online": 4,
-     "only": 3,
+     "online": 3,
+     "only": 2,
      "posts_per_day": 2.0
     },
     "datto_TCG": {
-     "online": 7,
+     "online": 5,
      "only": 1,
      "posts_per_day": 3.4
     }
@@ -2601,28 +2330,28 @@
    "cover": [
     {
      "handle": "SelectInfoDeals",
-     "adds": 82,
-     "coverage": 0.788
+     "adds": 51,
+     "coverage": 0.708
     },
     {
      "handle": "stock_alertv2",
      "adds": 9,
-     "coverage": 0.875
+     "coverage": 0.833
     },
     {
      "handle": "premium_kakaku",
      "adds": 5,
-     "coverage": 0.923
+     "coverage": 0.903
     },
     {
      "handle": "crashseq",
      "adds": 4,
-     "coverage": 0.962
+     "coverage": 0.958
     },
     {
      "handle": "p_bandai",
-     "adds": 3,
-     "coverage": 0.99
+     "adds": 2,
+     "coverage": 0.986
     },
     {
      "handle": "datto_TCG",
@@ -2640,7 +2369,7 @@
     "p_bandai",
     "datto_TCG"
    ],
-   "evaluated_at": "2026-12-10T22:52+09:00"
+   "evaluated_at": "2026-12-11T16:01+09:00"
   }
  }
 }
