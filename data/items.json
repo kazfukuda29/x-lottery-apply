@@ -1176,7 +1176,7 @@
  ],
  "review": [],
  "meta": {
-  "generated_at": "2026-12-14T10:40+09:00",
+  "generated_at": "2026-12-15T02:03+09:00",
   "site_url": "https://kazfukuda29.github.io/x-lottery-apply/",
   "repo": "kazfukuda29/x-lottery-apply",
   "model": "claude-opus-5-5",
@@ -1193,7 +1193,7 @@
    "X APIのクレジットが不足しています: {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}"
   ],
   "x_usage_today": {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "posts": 0,
    "requests": 0
   },
@@ -1241,7 +1241,7 @@
    "window_days": 14,
    "days_observed": 14,
    "target": 0.95,
-   "total": 56,
+   "total": 54,
    "accounts": {
     "crashseq": {
      "online": 13,
@@ -1249,7 +1249,7 @@
      "posts_per_day": 5.2
     },
     "premium_kakaku": {
-     "online": 18,
+     "online": 17,
      "only": 4,
      "posts_per_day": 12.2
     },
@@ -1259,13 +1259,13 @@
      "posts_per_day": 5.2
     },
     "stock_alertv2": {
-     "online": 17,
+     "online": 16,
      "only": 3,
      "posts_per_day": 32.0
     },
     "p_bandai": {
-     "online": 1,
-     "only": 1,
+     "online": 0,
+     "only": 0,
      "posts_per_day": 2.0
     },
     "datto_TCG": {
@@ -1278,40 +1278,35 @@
     {
      "handle": "SelectInfoDeals",
      "adds": 43,
-     "coverage": 0.768
-    },
-    {
-     "handle": "premium_kakaku",
-     "adds": 5,
-     "coverage": 0.857
+     "coverage": 0.796
     },
     {
      "handle": "crashseq",
      "adds": 4,
-     "coverage": 0.929
+     "coverage": 0.87
+    },
+    {
+     "handle": "premium_kakaku",
+     "adds": 4,
+     "coverage": 0.944
     },
     {
      "handle": "stock_alertv2",
      "adds": 3,
-     "coverage": 0.982
-    },
-    {
-     "handle": "p_bandai",
-     "adds": 1,
      "coverage": 1.0
     }
    ],
    "keep": [
     "SelectInfoDeals",
-    "premium_kakaku",
     "crashseq",
+    "premium_kakaku",
     "stock_alertv2"
    ],
    "drop": [
     "p_bandai",
     "datto_TCG"
    ],
-   "evaluated_at": "2026-12-14T10:40+09:00"
+   "evaluated_at": "2026-12-15T02:03+09:00"
   }
  }
 }
