@@ -1176,7 +1176,7 @@
  ],
  "review": [],
  "meta": {
-  "generated_at": "2026-12-15T02:03+09:00",
+  "generated_at": "2026-12-16T00:57+09:00",
   "site_url": "https://kazfukuda29.github.io/x-lottery-apply/",
   "repo": "kazfukuda29/x-lottery-apply",
   "model": "claude-opus-5-5",
@@ -1193,7 +1193,7 @@
    "X APIのクレジットが不足しています: {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}"
   ],
   "x_usage_today": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "posts": 0,
    "requests": 0
   },
@@ -1241,25 +1241,25 @@
    "window_days": 14,
    "days_observed": 14,
    "target": 0.95,
-   "total": 54,
+   "total": 52,
    "accounts": {
     "crashseq": {
-     "online": 13,
+     "online": 12,
      "only": 4,
      "posts_per_day": 5.2
     },
     "premium_kakaku": {
-     "online": 17,
+     "online": 16,
      "only": 4,
      "posts_per_day": 12.2
     },
     "SelectInfoDeals": {
-     "online": 43,
+     "online": 41,
      "only": 23,
      "posts_per_day": 5.2
     },
     "stock_alertv2": {
-     "online": 16,
+     "online": 14,
      "only": 3,
      "posts_per_day": 32.0
     },
@@ -1277,18 +1277,18 @@
    "cover": [
     {
      "handle": "SelectInfoDeals",
-     "adds": 43,
-     "coverage": 0.796
+     "adds": 41,
+     "coverage": 0.788
     },
     {
      "handle": "crashseq",
      "adds": 4,
-     "coverage": 0.87
+     "coverage": 0.865
     },
     {
      "handle": "premium_kakaku",
      "adds": 4,
-     "coverage": 0.944
+     "coverage": 0.942
     },
     {
      "handle": "stock_alertv2",
@@ -1306,7 +1306,7 @@
     "p_bandai",
     "datto_TCG"
    ],
-   "evaluated_at": "2026-12-15T02:03+09:00"
+   "evaluated_at": "2026-12-16T00:57+09:00"
   }
  }
 }
