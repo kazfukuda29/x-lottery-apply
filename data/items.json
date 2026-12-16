@@ -1176,7 +1176,7 @@
  ],
  "review": [],
  "meta": {
-  "generated_at": "2026-12-16T18:44+09:00",
+  "generated_at": "2026-12-17T04:50+09:00",
   "site_url": "https://kazfukuda29.github.io/x-lottery-apply/",
   "repo": "kazfukuda29/x-lottery-apply",
   "model": "claude-opus-5-5",
@@ -1193,7 +1193,7 @@
    "X APIのクレジットが不足しています: {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}"
   ],
   "x_usage_today": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "posts": 0,
    "requests": 0
   },
@@ -1241,25 +1241,25 @@
    "window_days": 14,
    "days_observed": 14,
    "target": 0.95,
-   "total": 52,
+   "total": 29,
    "accounts": {
     "crashseq": {
-     "online": 12,
+     "online": 7,
      "only": 4,
      "posts_per_day": 5.2
     },
     "premium_kakaku": {
-     "online": 16,
-     "only": 4,
+     "online": 9,
+     "only": 1,
      "posts_per_day": 12.2
     },
     "SelectInfoDeals": {
-     "online": 41,
-     "only": 23,
+     "online": 21,
+     "only": 13,
      "posts_per_day": 5.2
     },
     "stock_alertv2": {
-     "online": 14,
+     "online": 5,
      "only": 3,
      "posts_per_day": 32.0
     },
@@ -1277,36 +1277,36 @@
    "cover": [
     {
      "handle": "SelectInfoDeals",
-     "adds": 41,
-     "coverage": 0.788
+     "adds": 21,
+     "coverage": 0.724
     },
     {
      "handle": "crashseq",
      "adds": 4,
-     "coverage": 0.865
-    },
-    {
-     "handle": "premium_kakaku",
-     "adds": 4,
-     "coverage": 0.942
+     "coverage": 0.862
     },
     {
      "handle": "stock_alertv2",
      "adds": 3,
+     "coverage": 0.966
+    },
+    {
+     "handle": "premium_kakaku",
+     "adds": 1,
      "coverage": 1.0
     }
    ],
    "keep": [
     "SelectInfoDeals",
     "crashseq",
-    "premium_kakaku",
     "stock_alertv2"
    ],
    "drop": [
+    "premium_kakaku",
     "p_bandai",
     "datto_TCG"
    ],
-   "evaluated_at": "2026-12-16T18:44+09:00"
+   "evaluated_at": "2026-12-17T04:50+09:00"
   }
  }
 }
