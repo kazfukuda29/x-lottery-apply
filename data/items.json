@@ -1176,7 +1176,7 @@
  ],
  "review": [],
  "meta": {
-  "generated_at": "2026-12-18T23:48+09:00",
+  "generated_at": "2026-12-19T10:04+09:00",
   "site_url": "https://kazfukuda29.github.io/x-lottery-apply/",
   "repo": "kazfukuda29/x-lottery-apply",
   "model": "claude-opus-5-5",
@@ -1193,7 +1193,7 @@
    "X APIのクレジットが不足しています: {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}"
   ],
   "x_usage_today": {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "posts": 0,
    "requests": 0
   },
@@ -1284,7 +1284,7 @@
     "p_bandai",
     "datto_TCG"
    ],
-   "evaluated_at": "2026-12-18T23:48+09:00"
+   "evaluated_at": "2026-12-19T10:04+09:00"
   }
  }
 }
