@@ -32,286 +32,6 @@
    "updated_at": "2026-12-03T23:49+09:00"
   },
   {
-   "id": "i857cb113e8",
-   "product": "ノジマオンライン 2027年新春福袋 ① ゲーム・おもちゃ特典福袋",
-   "product_key": "ノジマオンライン2027年新春福袋1ゲームおもちゃ特典福袋",
-   "genre": "game",
-   "channel": "online",
-   "retailer": "ノジマ",
-   "apply_start": "2026-12-01T00:00+09:00",
-   "apply_end": "2026-12-13T23:59+09:00",
-   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
-   "detail_url": null,
-   "requirements": [],
-   "announce_date": "2026-12-21",
-   "sources": [
-    {
-     "post_id": "2127755044930175395",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
-     "created_at": "2026-12-01T22:21+09:00",
-     "likes": 6,
-     "reposts": 0
-    }
-   ],
-   "buzz": 6,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-02T19:29+09:00",
-   "updated_at": "2026-12-02T19:29+09:00"
-  },
-  {
-   "id": "i447ecd6ba2",
-   "product": "ノジマオンライン 2027年新春福袋 ② PS5＋ディスクドライブ福袋",
-   "product_key": "ノジマオンライン2027年新春福袋2ps5+ディスクドライブ福袋",
-   "genre": "game",
-   "channel": "online",
-   "retailer": "ノジマ",
-   "apply_start": "2026-12-01T00:00+09:00",
-   "apply_end": "2026-12-13T23:59+09:00",
-   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
-   "detail_url": null,
-   "requirements": [],
-   "announce_date": "2026-12-21",
-   "sources": [
-    {
-     "post_id": "2127755044930175395",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
-     "created_at": "2026-12-01T22:21+09:00",
-     "likes": 6,
-     "reposts": 0
-    }
-   ],
-   "buzz": 6,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-02T19:29+09:00",
-   "updated_at": "2026-12-02T19:29+09:00"
-  },
-  {
-   "id": "ic68d2978f5",
-   "product": "ノジマオンライン 2027年新春福袋 ③ PS5 Pro本体(N)",
-   "product_key": "ノジマオンライン2027年新春福袋3ps5pro本体n",
-   "genre": "game",
-   "channel": "online",
-   "retailer": "ノジマ",
-   "apply_start": "2026-12-01T00:00+09:00",
-   "apply_end": "2026-12-13T23:59+09:00",
-   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
-   "detail_url": null,
-   "requirements": [],
-   "announce_date": "2026-12-21",
-   "sources": [
-    {
-     "post_id": "2127755044930175395",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
-     "created_at": "2026-12-01T22:21+09:00",
-     "likes": 6,
-     "reposts": 0
-    }
-   ],
-   "buzz": 6,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-02T19:29+09:00",
-   "updated_at": "2026-12-02T19:29+09:00"
-  },
-  {
-   "id": "i6d00b9414b",
-   "product": "ノジマオンライン 2027年新春福袋 ④ Switch2本体＋アクセサリー2点セット",
-   "product_key": "ノジマオンライン2027年新春福袋4switch2本体+アクセサリー2点セット",
-   "genre": "game",
-   "channel": "online",
-   "retailer": "ノジマ",
-   "apply_start": "2026-12-01T00:00+09:00",
-   "apply_end": "2026-12-13T23:59+09:00",
-   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
-   "detail_url": null,
-   "requirements": [],
-   "announce_date": "2026-12-21",
-   "sources": [
-    {
-     "post_id": "2127755044930175395",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
-     "created_at": "2026-12-01T22:21+09:00",
-     "likes": 6,
-     "reposts": 0
-    }
-   ],
-   "buzz": 6,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-02T19:29+09:00",
-   "updated_at": "2026-12-02T19:29+09:00"
-  },
-  {
-   "id": "i8327008512",
-   "product": "ノジマオンライン 2027年新春福袋 ⑤ 超軽量＆光学30倍ズーム ビデオカメラ",
-   "product_key": "ノジマオンライン2027年新春福袋5超軽量&光学30倍ズームビデオカメラ",
-   "genre": "other",
-   "channel": "online",
-   "retailer": "ノジマ",
-   "apply_start": "2026-12-01T00:00+09:00",
-   "apply_end": "2026-12-13T23:59+09:00",
-   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
-   "detail_url": null,
-   "requirements": [],
-   "announce_date": "2026-12-21",
-   "sources": [
-    {
-     "post_id": "2127755044930175395",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
-     "created_at": "2026-12-01T22:21+09:00",
-     "likes": 6,
-     "reposts": 0
-    }
-   ],
-   "buzz": 6,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-02T19:29+09:00",
-   "updated_at": "2026-12-02T19:29+09:00"
-  },
-  {
-   "id": "ic57eb424f9",
-   "product": "ノジマオンライン 2027年新春福袋 ⑥ スリム＆高倍率コンデジ",
-   "product_key": "ノジマオンライン2027年新春福袋6スリム&高倍率コンデジ",
-   "genre": "other",
-   "channel": "online",
-   "retailer": "ノジマ",
-   "apply_start": "2026-12-01T00:00+09:00",
-   "apply_end": "2026-12-13T23:59+09:00",
-   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
-   "detail_url": null,
-   "requirements": [],
-   "announce_date": "2026-12-21",
-   "sources": [
-    {
-     "post_id": "2127755044930175395",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
-     "created_at": "2026-12-01T22:21+09:00",
-     "likes": 6,
-     "reposts": 0
-    }
-   ],
-   "buzz": 6,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-02T19:29+09:00",
-   "updated_at": "2026-12-02T19:29+09:00"
-  },
-  {
-   "id": "i857c33996f",
-   "product": "ノジマオンライン 2027年新春福袋 ⑦ Vlog・動画も撮れるミラーレス一眼",
-   "product_key": "ノジマオンライン2027年新春福袋7vlog動画も撮れるミラーレス一眼",
-   "genre": "other",
-   "channel": "online",
-   "retailer": "ノジマ",
-   "apply_start": "2026-12-01T00:00+09:00",
-   "apply_end": "2026-12-13T23:59+09:00",
-   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
-   "detail_url": null,
-   "requirements": [],
-   "announce_date": "2026-12-21",
-   "sources": [
-    {
-     "post_id": "2127755044930175395",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
-     "created_at": "2026-12-01T22:21+09:00",
-     "likes": 6,
-     "reposts": 0
-    }
-   ],
-   "buzz": 6,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-02T19:29+09:00",
-   "updated_at": "2026-12-02T19:29+09:00"
-  },
-  {
-   "id": "if68a39eecc",
-   "product": "ノジマオンライン 2027年新春福袋 ⑧ 4K高画質 プレミアムビデオカメラ",
-   "product_key": "ノジマオンライン2027年新春福袋84k高画質プレミアムビデオカメラ",
-   "genre": "other",
-   "channel": "online",
-   "retailer": "ノジマ",
-   "apply_start": "2026-12-01T00:00+09:00",
-   "apply_end": "2026-12-13T23:59+09:00",
-   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
-   "detail_url": null,
-   "requirements": [],
-   "announce_date": "2026-12-21",
-   "sources": [
-    {
-     "post_id": "2127755044930175395",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
-     "created_at": "2026-12-01T22:21+09:00",
-     "likes": 6,
-     "reposts": 0
-    }
-   ],
-   "buzz": 6,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-02T19:29+09:00",
-   "updated_at": "2026-12-02T19:29+09:00"
-  },
-  {
-   "id": "i09169552be",
-   "product": "ノジマオンライン 2027年新春福袋 ⑨ 大口径レンズ＆大型センサー本格コンデジ",
-   "product_key": "ノジマオンライン2027年新春福袋9大口径レンズ&大型センサー本格コンデジ",
-   "genre": "other",
-   "channel": "online",
-   "retailer": "ノジマ",
-   "apply_start": "2026-12-01T00:00+09:00",
-   "apply_end": "2026-12-13T23:59+09:00",
-   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/",
-   "detail_url": null,
-   "requirements": [],
-   "announce_date": "2026-12-21",
-   "sources": [
-    {
-     "post_id": "2127755044930175395",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127755044930175395",
-     "created_at": "2026-12-01T22:21+09:00",
-     "likes": 6,
-     "reposts": 0
-    }
-   ],
-   "buzz": 6,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-02T19:29+09:00",
-   "updated_at": "2026-12-02T19:29+09:00"
-  },
-  {
-   "id": "if403c202ac",
-   "product": "ノジマオンライン 2027年新春福袋（PS5 Pro・Switch2など全9種）",
-   "product_key": "ノジマオンライン2027年新春福袋ps5proswitch2など全9種",
-   "genre": "game",
-   "channel": "online",
-   "retailer": "ノジマ",
-   "apply_start": null,
-   "apply_end": "2026-12-13T23:59+09:00",
-   "apply_url": "https://online.nojima.co.jp/contents/fukubukuro/#entry",
-   "detail_url": null,
-   "requirements": [],
-   "announce_date": "2026-12-21",
-   "sources": [
-    {
-     "post_id": "2127779471046643826",
-     "author": "premium_kakaku",
-     "url": "https://x.com/premium_kakaku/status/2127779471046643826",
-     "created_at": "2026-12-01T23:58+09:00",
-     "likes": 0,
-     "reposts": 1
-    }
-   ],
-   "buzz": 1,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-02T19:29+09:00",
-   "updated_at": "2026-12-02T19:29+09:00"
-  },
-  {
    "id": "icb72d82447",
    "product": "MGSD福袋 3点セット（フリーダム・デスティニー・バルバトス）",
    "product_key": "mgsd福袋3点セットフリーダムデスティニーバルバトス",
@@ -785,7 +505,7 @@
  ],
  "review": [],
  "meta": {
-  "generated_at": "2026-12-24T20:15+09:00",
+  "generated_at": "2026-12-25T03:30+09:00",
   "site_url": "https://kazfukuda29.github.io/x-lottery-apply/",
   "repo": "kazfukuda29/x-lottery-apply",
   "model": "claude-opus-5-5",
@@ -802,7 +522,7 @@
    "X APIのクレジットが不足しています: {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}"
   ],
   "x_usage_today": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "posts": 0,
    "requests": 0
   },
@@ -826,12 +546,12 @@
     "only": 0
    },
    "premium_kakaku": {
-    "items": 4,
-    "only": 4
+    "items": 3,
+    "only": 3
    },
    "SelectInfoDeals": {
-    "items": 15,
-    "only": 10
+    "items": 6,
+    "only": 1
    },
    "stock_alertv2": {
     "items": 3,
@@ -893,7 +613,7 @@
     "p_bandai",
     "datto_TCG"
    ],
-   "evaluated_at": "2026-12-24T20:15+09:00"
+   "evaluated_at": "2026-12-25T03:30+09:00"
   }
  }
 }
