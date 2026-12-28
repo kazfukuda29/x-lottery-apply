@@ -69,31 +69,6 @@
   }
  },
  "items": {
-  "ibd4fa2f5ad": {
-   "authors": [
-    "crashseq",
-    "selectinfodeals"
-   ],
-   "first_seen": "2026-11-29T01:43+09:00",
-   "apply_end": "2026-12-01T23:45+09:00",
-   "label": "Luruna Card｜ポケモンカードゲーム 拡張パック「インフェルノX」 BOX"
-  },
-  "i52e725fec9": {
-   "authors": [
-    "datto_tcg"
-   ],
-   "first_seen": "2026-11-29T01:43+09:00",
-   "apply_end": "2026-11-29T23:30+09:00",
-   "label": "ローソン｜ポケモンカードゲーム 30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー"
-  },
-  "i0c4a28edb0": {
-   "authors": [
-    "premium_kakaku"
-   ],
-   "first_seen": "2026-11-29T01:43+09:00",
-   "apply_end": "2026-11-30T12:00+09:00",
-   "label": "リコーイメージングストア｜RICOH GR IV HDF"
-  },
   "i9199b36ab6": {
    "authors": [
     "stock_alertv2"
