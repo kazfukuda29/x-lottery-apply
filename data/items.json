@@ -1,94 +1,6 @@
 {
  "items": [
   {
-   "id": "i01f23f8439",
-   "product": "ポケモンカードゲーム 30th CELEBRATION FUTURISTIC BOX",
-   "product_key": "ポケモンカードゲーム30thcelebrationfuturisticbox",
-   "genre": "tcg",
-   "channel": "online",
-   "retailer": "トレカショップ DANDAN BASE店",
-   "apply_start": "2026-12-03T00:00+09:00",
-   "apply_end": "2026-12-07T23:59+09:00",
-   "apply_url": "https://gamesearch.base.ec/items/167638058",
-   "detail_url": null,
-   "requirements": [
-    "購入履歴",
-    "クレジットカード"
-   ],
-   "announce_date": "2026-12-27",
-   "sources": [
-    {
-     "post_id": "2128487334199115921",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2128487334199115921",
-     "created_at": "2026-12-03T22:51+09:00",
-     "likes": 2,
-     "reposts": 0
-    }
-   ],
-   "buzz": 2,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-03T23:49+09:00",
-   "updated_at": "2026-12-03T23:49+09:00"
-  },
-  {
-   "id": "ib13e434705",
-   "product": "ポケモンカードゲーム プレミアムデッキセット エーフィ・ブラッキー",
-   "product_key": "ポケモンカードゲームプレミアムデッキセットエーフィブラッキー",
-   "genre": "tcg",
-   "channel": "online",
-   "retailer": "Luruna Card",
-   "apply_start": "2026-11-27T00:00+09:00",
-   "apply_end": "2026-12-25T23:45+09:00",
-   "apply_url": "https://card.luruna.jp/items/167125203",
-   "detail_url": null,
-   "requirements": [
-    "購入履歴",
-    "PAY IDフォロー",
-    "レビュー投稿",
-    "フォロー"
-   ],
-   "announce_date": "2026-12-27",
-   "sources": [
-    {
-     "post_id": "2127651473005879609",
-     "author": "stock_alertv2",
-     "url": "https://x.com/stock_alertv2/status/2127651473005879609",
-     "created_at": "2026-12-01T15:30+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2127755925167747421",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2127755925167747421",
-     "created_at": "2026-12-01T22:25+09:00",
-     "likes": 2,
-     "reposts": 1
-    },
-    {
-     "post_id": "2128132849815736737",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2128132849815736737",
-     "created_at": "2026-12-02T23:23+09:00",
-     "likes": 0,
-     "reposts": 0
-    },
-    {
-     "post_id": "2128487334199115921",
-     "author": "SelectInfoDeals",
-     "url": "https://x.com/SelectInfoDeals/status/2128487334199115921",
-     "created_at": "2026-12-03T22:51+09:00",
-     "likes": 2,
-     "reposts": 0
-    }
-   ],
-   "buzz": 3,
-   "extracted_by": "ai",
-   "first_seen": "2026-12-01T19:31+09:00",
-   "updated_at": "2026-12-03T23:49+09:00"
-  },
-  {
    "id": "if1ed01fdff",
    "product": "ポケモンカードゲーム 拡張パック「30th CELEBRATION」 BOX",
    "product_key": "ポケモンカードゲーム拡張パック30thcelebrationbox",
@@ -210,7 +122,7 @@
  ],
  "review": [],
  "meta": {
-  "generated_at": "2026-12-30T20:39+09:00",
+  "generated_at": "2026-12-31T04:14+09:00",
   "site_url": "https://kazfukuda29.github.io/x-lottery-apply/",
   "repo": "kazfukuda29/x-lottery-apply",
   "model": "claude-opus-5-5",
@@ -227,7 +139,7 @@
    "X APIのクレジットが不足しています: {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}"
   ],
   "x_usage_today": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "posts": 0,
    "requests": 0
   },
@@ -255,11 +167,11 @@
     "only": 2
    },
    "SelectInfoDeals": {
-    "items": 3,
-    "only": 1
+    "items": 1,
+    "only": 0
    },
    "stock_alertv2": {
-    "items": 1,
+    "items": 0,
     "only": 0
    },
    "p_bandai": {
@@ -318,7 +230,7 @@
     "p_bandai",
     "datto_TCG"
    ],
-   "evaluated_at": "2026-12-30T20:39+09:00"
+   "evaluated_at": "2026-12-31T04:14+09:00"
   }
  }
 }
